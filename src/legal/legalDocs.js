@@ -1,16 +1,16 @@
 // US & Texas (Austin / Travis County) Restaurant Legal, FDA/TFER Food Safety, Allergen, Cookie & ADA Compliance Suite
-// Prepared for Delicias Luvianos — 601 E Rundberg Ln, Austin, TX 78753 • (512) 835-1894
+// Prepared for Delicias Luvianos — 589 E Rundberg Ln, Austin, TX 78753 • (512) 550-5835
 
 export const LEGAL_KINDS = ['allergens', 'privacy', 'terms', 'cookies', 'accessibility'];
 
 export const RESTAURANT_LEGAL_INFO = {
   name: 'Delicias Luvianos',
-  address: '601 E Rundberg Ln, Austin, TX 78753',
+  address: '589 E Rundberg Ln, Austin, TX 78753',
   city: 'Austin',
   state: 'Texas',
   county: 'Travis County',
-  phoneDisplay: '(512) 835-1894',
-  phoneHref: 'tel:5128351894',
+  phoneDisplay: '(512) 550-5835',
+  phoneHref: 'tel:+15125505835',
   effectiveDate: {
     es: '21 de noviembre de 2026',
     en: 'November 21, 2026',
@@ -45,7 +45,7 @@ export function getMenuAdvisoryText(lang = 'es') {
       rawAdvisory:
         '* CONSUMER ADVISORY (Texas Food Establishment Rules §228.75 / FDA Food Code): Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs (including citrus-cured raw shrimp in Aguachiles) may increase your risk of foodborne illness, especially if you have certain medical conditions.',
       allergenWarning:
-        'ALLERGEN DISCLOSURE (FDA FALCPA / FASTER Act): Our authentic Mexican dishes are prepared from scratch in a kitchen that handles major food allergens including crustacean shellfish (shrimp/seafood), fish, peanuts, tree nuts, sesame, wheat/gluten, milk/dairy (queso fresco, cotija, Oaxaca, sour cream), eggs, and soy. Traditional sauces such as our homemade Mole may contain nuts, seeds, wheat, or spices. While we take precautions, cross-contact in shared cooking areas, griddles (comales), and fryers cannot be 100% eliminated. Please alert our staff at (512) 835-1894 before ordering if you have any food allergy or dietary restriction.',
+        'ALLERGEN DISCLOSURE (FDA FALCPA / FASTER Act): Our authentic Mexican dishes are prepared from scratch in a kitchen that handles major food allergens including crustacean shellfish (shrimp/seafood), fish, peanuts, tree nuts, sesame, wheat/gluten, milk/dairy (queso fresco, cotija, Oaxaca, sour cream), eggs, and soy. Traditional sauces such as our homemade Mole may contain nuts, seeds, wheat, or spices. While we take precautions, cross-contact in shared cooking areas, griddles (comales), and fryers cannot be 100% eliminated. Please alert our staff at (512) 550-5835 before ordering if you have any food allergy or dietary restriction.',
       pricingDisclaimer:
         'MENU & DELIVERY DISCLAIMER: Dish photographs are for illustrative purposes. Dish availability (including weekend specialties like Goat Barbacoa), ingredients, and pricing are subject to change without notice. Delicias Luvianos is not responsible for outdated menus, markups, or service errors on unaffiliated third-party delivery platforms.',
       manageCookiesLabel: 'Cookie Preferences',
@@ -58,7 +58,7 @@ export function getMenuAdvisoryText(lang = 'es') {
     rawAdvisory:
       '* AVISO AL CONSUMIDOR (Reglas de Establecimientos de Alimentos de Texas TFER §228.75 / Código Alimentario de la FDA): El consumo de carnes, aves, mariscos, crustáceos o huevos crudos o poco cocidos (incluyendo camarón crudo curtido en limón en nuestros Aguachiles) puede aumentar el riesgo de contraer enfermedades transmitidas por alimentos, especialmente si usted padece ciertas condiciones médicas.',
     allergenWarning:
-      'DECLARACIÓN DE ALÉRGENOS (Ley Federal FALCPA / FASTER de EE. UU.): Nuestros platillos tradicionales se preparan artesanalmente en una cocina que procesa los principales alérgenos alimentarios, incluyendo crustáceos y mariscos (camarón), pescado, cacahuates (maní), frutos secos/nueces, ajonjolí (sésamo), trigo/gluten, leche y derivados lácteos (queso fresco, cotija, Oaxaca, crema), huevo y soya. Salsas tradicionales como nuestro Mole Casero pueden contener semillas, frutos secos, cacahuate, trigo o especias. Aunque tomamos precauciones de higiene, no podemos garantizar la ausencia total de contacto cruzado en comales, freidoras y áreas compartidas. Por favor informe a nuestro personal al (512) 835-1894 antes de ordenar si tiene alguna alergia alimentaria.',
+      'DECLARACIÓN DE ALÉRGENOS (Ley Federal FALCPA / FASTER de EE. UU.): Nuestros platillos tradicionales se preparan artesanalmente en una cocina que procesa los principales alérgenos alimentarios, incluyendo crustáceos y mariscos (camarón), pescado, cacahuates (maní), frutos secos/nueces, ajonjolí (sésamo), trigo/gluten, leche y derivados lácteos (queso fresco, cotija, Oaxaca, crema), huevo y soya. Salsas tradicionales como nuestro Mole Casero pueden contener semillas, frutos secos, cacahuate, trigo o especias. Aunque tomamos precauciones de higiene, no podemos garantizar la ausencia total de contacto cruzado en comales, freidoras y áreas compartidas. Por favor informe a nuestro personal al (512) 550-5835 antes de ordenar si tiene alguna alergia alimentaria.',
     pricingDisclaimer:
       'AVISO SOBRE EL MENÚ Y ENTREGAS: Las fotografías de los platillos son de carácter ilustrativo. La disponibilidad de platillos (como especialidades de fin de semana), ingredientes, horarios y precios en el restaurante están sujetos a cambios sin previo aviso. Delicias Luvianos no se hace responsable por precios desactualizados o cargos adicionales publicados en plataformas externas de entrega a domicilio.',
     manageCookiesLabel: 'Preferencias de Cookies',

@@ -12,9 +12,10 @@ export const menuData = {
       tag: "Tradición y Sabor Auténtico de Tierra Caliente",
       title: "Delicias Luvianos",
       subtitle: "Auténtica comida tradicional mexicana en Austin, Texas. Famosos por nuestras tortillas hechas a mano al momento, porciones generosas y exquisito mole de la casa.",
-      address: "601 E Rundberg Ln, Austin, TX 78753",
-      phone: "(512) 835-1894",
+      address: "589 E Rundberg Ln, Austin, TX 78753",
+      phone: "(512) 550-5835",
       callUs: "Llamar Ahora",
+      whatsappUs: "Ordenar por WhatsApp",
       viewMenu: "Explorar Menú",
       viewTodaySpecial: "Ver Especial de Hoy",
       seeGallery: "Galería de Platillos",
@@ -225,6 +226,15 @@ export const menuData = {
           description: "Salchicha clásica en pan suave ligeramente tostado, acompañado de papas a la francesa doraditas y su vasito de catsup aparte.",
           includes: ["Hot Dog en Pan Suave", "Papas a la Francesa", "Catsup por Separado"],
           dietaryNote: "Contiene trigo (pídelo con o sin mayonesa)"
+        },
+        {
+          id: "kids-hamburguesa",
+          name: "Hamburguesa con Queso y Papas",
+          subtitle: "Jugosa y recién hecha",
+          image: "/dishes/hamburguesa.png",
+          description: "Carne a la plancha con queso amarillo derretido en pan brioche suave y doradito, servida con papas a la francesa sazonadas y catsup aparte.",
+          includes: ["Hamburguesa con Queso", "Papas a la Francesa", "Catsup por Separado"],
+          dietaryNote: "Contiene trigo y lácteos • Sin picante"
         }
       ]
     },
@@ -237,8 +247,8 @@ export const menuData = {
         { day: "Viernes - Sábado", time: "7:00 AM - 12:00 AM", closed: false },
         { day: "Domingo", time: "6:00 AM - 12:00 AM", closed: false },
       ],
-      noticeDeliveryTitle: "Pedidos Directos para Recoger",
-      noticeDeliveryText: "Actualmente, el servicio de entrega a través de plataformas como Uber Eats o Postmates podría no estar disponible en tu zona. Llámanos directo al (512) 835-1894 para preparar tu orden recién hecha.",
+      noticeDeliveryTitle: "Ordena para Llevar (WhatsApp o Teléfono)",
+      noticeDeliveryText: "Pide directo para llevar por WhatsApp o llámanos al (512) 550-5835 y recoge tu orden recién hecha en 589 E Rundberg Ln.",
       features: [
         "Tortillas 100% hechas a mano",
         "Asientos al aire libre cubiertos",
@@ -542,6 +552,14 @@ export const menuData = {
         image: "/dishes/kids-hot-dog.png",
         description: "Salchicha clásica en pan suave ligeramente tostado, acompañado de papas a la francesa y catsup aparte.",
         tags: ["Menú Infantil", "Sin Picante"]
+      },
+      {
+        id: "hamburguesa",
+        name: "Hamburguesa con Queso y Papas",
+        category: "ninos",
+        image: "/dishes/hamburguesa.png",
+        description: "Hamburguesa a la plancha con queso fundido en pan doradito, acompañada de abundantes papas a la francesa sazonadas y catsup aparte.",
+        tags: ["Menú Infantil", "Con Papas"]
       }
     ],
     physicalMenu: {
@@ -574,9 +592,10 @@ export const menuData = {
       tag: "Authentic Guerrero & Tierra Caliente Heritage",
       title: "Delicias Luvianos",
       subtitle: "Authentic traditional Mexican cuisine in Austin, Texas. Renowned for our fresh handmade corn tortillas, generous portions, and signature homemade mole.",
-      address: "601 E Rundberg Ln, Austin, TX 78753",
-      phone: "(512) 835-1894",
+      address: "589 E Rundberg Ln, Austin, TX 78753",
+      phone: "(512) 550-5835",
       callUs: "Call to Order",
+      whatsappUs: "Order on WhatsApp",
       viewMenu: "Explore Menu",
       viewTodaySpecial: "See Today's Special",
       seeGallery: "Dish Gallery",
@@ -787,6 +806,15 @@ export const menuData = {
           description: "Classic all-beef style frank in a lightly toasted soft bun, served with golden seasoned french fries and a side cup of ketchup.",
           includes: ["Soft-Bun Hot Dog", "Seasoned Fries", "Ketchup Cup on Side"],
           dietaryNote: "Contains wheat (with or without mayo)"
+        },
+        {
+          id: "kids-hamburguesa",
+          name: "Cheeseburger & Fries",
+          subtitle: "Juicy & made to order",
+          image: "/dishes/hamburguesa.png",
+          description: "Griddled beef patty topped with melted American cheese on a toasted brioche bun, served with seasoned french fries and ketchup on the side.",
+          includes: ["Cheeseburger", "Seasoned Fries", "Ketchup Cup on Side"],
+          dietaryNote: "Contains wheat & dairy • Zero spice"
         }
       ]
     },
@@ -799,8 +827,8 @@ export const menuData = {
         { day: "Friday - Saturday", time: "7:00 AM - 12:00 AM", closed: false },
         { day: "Sunday", time: "6:00 AM - 12:00 AM", closed: false },
       ],
-      noticeDeliveryTitle: "Direct Phone Takeout Notice",
-      noticeDeliveryText: "Delivery through third-party platforms like Uber Eats or Postmates may be unavailable in your area. Call us directly at (512) 835-1894 for fast, piping-hot pick-up.",
+      noticeDeliveryTitle: "Order for Takeout (WhatsApp or Phone)",
+      noticeDeliveryText: "Message us directly on WhatsApp or call (512) 550-5835 for fast, piping-hot takeout pick-up at 589 E Rundberg Ln.",
       features: [
         "100% Handcrafted Tortillas",
         "Covered Outdoor Patio Seating",
@@ -1104,6 +1132,14 @@ export const menuData = {
         image: "/dishes/kids-hot-dog.png",
         description: "Classic frank in a lightly toasted soft bun, served with seasoned french fries and ketchup on the side.",
         tags: ["Kids Menu", "Mild"]
+      },
+      {
+        id: "hamburguesa",
+        name: "Cheeseburger & Fries",
+        category: "ninos",
+        image: "/dishes/hamburguesa.png",
+        description: "Juicy griddled burger with melted cheese on a toasted bun, served with crispy seasoned french fries and ketchup on the side.",
+        tags: ["Kids Menu", "With Fries"]
       }
     ],
     physicalMenu: {

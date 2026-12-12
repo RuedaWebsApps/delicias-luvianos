@@ -128,7 +128,7 @@ export default function AudioPlayer({ lang = 'es' }) {
     : 'Mute music';
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 select-none">
+    <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 select-none">
       <div
         className={`flex items-center gap-1.5 rounded-full border p-1.5 shadow-2xl backdrop-blur-md transition-all duration-300 ${
           isPlaying && !isMuted
@@ -166,7 +166,7 @@ export default function AudioPlayer({ lang = 'es' }) {
             <Music className="w-4 h-4 shrink-0 text-amber-400/80" />
           )}
 
-          <span className="text-xs uppercase tracking-wider font-bold pr-0.5">
+          <span className="hidden sm:inline text-xs uppercase tracking-wider font-bold pr-0.5">
             {isPlaying
               ? isMuted
                 ? lang === 'es'

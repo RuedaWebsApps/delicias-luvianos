@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { CalendarDays, Clock, Phone, ZoomIn, Check, Utensils } from 'lucide-react';
+import WhatsAppIcon, { PHONE_DISPLAY, PHONE_HREF, getWhatsAppUrl } from './WhatsAppIcon';
 
 function getAustinDayIndex() {
   try {
@@ -55,7 +56,7 @@ export default function DailySpecialsSection({ data, lang, onPreview }) {
 
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-stone-900 border border-stone-800 text-stone-300 text-xs font-medium">
                 <Clock className="w-3.5 h-3.5 text-amber-500" />
-                {activeDay.hours}
+                <span>{activeDay.name}: {activeDay.hours}</span>
               </span>
             </div>
 
@@ -224,11 +225,20 @@ export default function DailySpecialsSection({ data, lang, onPreview }) {
 
                     <div className="pt-3 flex flex-wrap items-center gap-3">
                       <a
-                        href="tel:5128351894"
-                        className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-extrabold text-xs uppercase tracking-wider transition-colors"
+                        href={getWhatsAppUrl(lang, `${activeDay.name} - ${dish.name}`)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-extrabold text-xs uppercase tracking-wider transition-colors"
+                      >
+                        <WhatsAppIcon className="w-4 h-4" />
+                        <span>{lang === 'es' ? 'Pedir por WhatsApp' : 'Order on WhatsApp'}</span>
+                      </a>
+                      <a
+                        href={PHONE_HREF}
+                        className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-extrabold text-xs uppercase tracking-wider transition-colors"
                       >
                         <Phone className="w-4 h-4" />
-                        <span>{data.orderCta}</span>
+                        <span>{PHONE_DISPLAY}</span>
                       </a>
                     </div>
                   </div>
@@ -294,14 +304,25 @@ export default function DailySpecialsSection({ data, lang, onPreview }) {
                           ))}
                         </div>
 
-                        <div className="pt-3 border-t border-stone-800/80 flex items-center justify-between gap-2">
-                          <a
-                            href="tel:5128351894"
-                            className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-400 hover:text-amber-300 transition-colors"
-                          >
-                            <Phone className="w-3.5 h-3.5" />
-                            <span>(512) 835-1894</span>
-                          </a>
+                        <div className="pt-3 border-t border-stone-800/80 flex flex-wrap items-center justify-between gap-2">
+                          <div className="flex items-center gap-3">
+                            <a
+                              href={getWhatsAppUrl(lang, `${activeDay.name} - ${dish.name}`)}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5 text-xs font-extrabold text-emerald-400 hover:text-emerald-300 transition-colors"
+                            >
+                              <WhatsAppIcon className="w-3.5 h-3.5" />
+                              <span>WhatsApp</span>
+                            </a>
+                            <a
+                              href={PHONE_HREF}
+                              className="inline-flex items-center gap-1 text-xs font-bold text-amber-400 hover:text-amber-300 transition-colors"
+                            >
+                              <Phone className="w-3.5 h-3.5" />
+                              <span>{PHONE_DISPLAY}</span>
+                            </a>
+                          </div>
                           <button
                             type="button"
                             onClick={() =>
@@ -313,7 +334,7 @@ export default function DailySpecialsSection({ data, lang, onPreview }) {
                             }
                             className="text-xs text-stone-400 hover:text-stone-200 underline underline-offset-4 cursor-pointer"
                           >
-                            {lang === 'es' ? 'Ampliar plato' : 'Zoom dish'}
+                            {lang === 'es' ? 'Ampliar' : 'Zoom'}
                           </button>
                         </div>
                       </div>

@@ -1,5 +1,6 @@
 import React from 'react';
-import { Check, ShieldCheck, ZoomIn, Sparkles, Info } from 'lucide-react';
+import { Check, ShieldCheck, ZoomIn, Sparkles, Info, Phone } from 'lucide-react';
+import WhatsAppIcon, { PHONE_DISPLAY, PHONE_HREF, getWhatsAppUrl } from './WhatsAppIcon';
 
 export default function KidsMenuSection({ data, lang, onPreview, onOpenAllergens }) {
   return (
@@ -53,8 +54,8 @@ export default function KidsMenuSection({ data, lang, onPreview, onOpenAllergens
           </button>
         </div>
 
-        {/* 3 Large Point-and-Pick Visual Kids Cards */}
-        <div className="grid md:grid-cols-3 gap-7">
+        {/* 4 Large Point-and-Pick Visual Kids Cards */}
+        <div className="grid sm:grid-cols-2 xl:grid-cols-4 gap-6">
           {data.items.map((item, index) => {
             // Subtle festive Mexican accent rotation per card (Marigold, Coral-Rose, Talavera-Teal)
             const accents = [
@@ -138,20 +139,16 @@ export default function KidsMenuSection({ data, lang, onPreview, onOpenAllergens
                     </div>
 
                     <div className="pt-3 border-t border-stone-800 flex items-center justify-between gap-2 text-[11px] text-stone-400">
-                      <span>{item.dietaryNote}</span>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          onPreview({
-                            src: item.image,
-                            title: `${data.heading} • ${item.name}`,
-                            desc: item.description,
-                          })
-                        }
-                        className="text-amber-300 hover:text-amber-200 font-semibold underline underline-offset-4 cursor-pointer shrink-0"
+                      <span className="truncate">{item.dietaryNote}</span>
+                      <a
+                        href={getWhatsAppUrl(lang, item.name)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300 font-bold shrink-0"
                       >
-                        {lang === 'es' ? 'Ver plato' : 'View plate'}
-                      </button>
+                        <WhatsAppIcon className="w-3.5 h-3.5" />
+                        <span>{lang === 'es' ? 'Pedir' : 'Order'}</span>
+                      </a>
                     </div>
                   </div>
                 </div>
@@ -161,7 +158,7 @@ export default function KidsMenuSection({ data, lang, onPreview, onOpenAllergens
         </div>
 
         {/* Parent Customization Callout Bar */}
-        <div className="mt-8 p-4 sm:p-5 rounded-2xl bg-stone-900/80 border border-amber-500/25 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div className="mt-8 p-4 sm:p-5 rounded-2xl bg-stone-900/80 border border-amber-500/25 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
           <div className="flex items-start sm:items-center gap-3">
             <div className="p-2 rounded-xl bg-amber-500/15 text-amber-300 border border-amber-500/30 shrink-0">
               <Sparkles className="w-5 h-5" />
@@ -170,12 +167,24 @@ export default function KidsMenuSection({ data, lang, onPreview, onOpenAllergens
               {data.swapNote}
             </p>
           </div>
-          <a
-            href="tel:5128351894"
-            className="shrink-0 px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-extrabold text-xs uppercase tracking-wider transition-colors"
-          >
-            {lang === 'es' ? 'Ordenar: (512) 835-1894' : 'Order: (512) 835-1894'}
-          </a>
+          <div className="flex flex-wrap items-center gap-2.5 shrink-0 w-full sm:w-auto">
+            <a
+              href={getWhatsAppUrl(lang)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-extrabold text-xs uppercase tracking-wider transition-colors"
+            >
+              <WhatsAppIcon className="w-4 h-4" />
+              <span>WhatsApp</span>
+            </a>
+            <a
+              href={PHONE_HREF}
+              className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-extrabold text-xs uppercase tracking-wider transition-colors"
+            >
+              <Phone className="w-3.5 h-3.5" />
+              <span>{PHONE_DISPLAY}</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>

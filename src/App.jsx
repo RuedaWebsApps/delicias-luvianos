@@ -23,6 +23,15 @@ import CookieBanner from './components/CookieBanner';
 import LegalModal from './components/LegalModal';
 import DailySpecialsSection from './components/DailySpecialsSection';
 import KidsMenuSection from './components/KidsMenuSection';
+import WhatsAppIcon, {
+  PHONE_DISPLAY,
+  PHONE_HREF,
+  ADDRESS_STREET,
+  ADDRESS_FULL,
+  MAPS_URL,
+  MAPS_EMBED_URL,
+  getWhatsAppUrl,
+} from './components/WhatsAppIcon';
 import {
   LEGAL_KINDS,
   getLegalLabel,
@@ -49,7 +58,7 @@ export default function App() {
   });
 
   return (
-    <div className="min-h-screen bg-stone-950 text-stone-100 flex flex-col font-sans selection:bg-amber-500 selection:text-stone-950">
+    <div className="min-h-screen w-full max-w-full overflow-x-clip bg-stone-950 text-stone-100 flex flex-col font-sans selection:bg-amber-500 selection:text-stone-950">
       {/* Background ambient lighting */}
       <div className="fixed inset-0 pointer-events-none z-0">
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[500px] bg-gradient-to-b from-amber-600/10 via-amber-700/5 to-transparent blur-3xl rounded-full" />
@@ -57,21 +66,21 @@ export default function App() {
       </div>
 
       {/* Navigation */}
-      <header className="sticky top-0 z-40 bg-stone-950/90 backdrop-blur-md border-b border-stone-800/80">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <header className="sticky top-0 z-40 w-full max-w-full bg-stone-950/90 backdrop-blur-md border-b border-stone-800/80">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2">
           {/* Logo & Brand */}
-          <a href="#" className="flex items-center gap-3 group shrink-0">
+          <a href="#" className="flex items-center gap-2 sm:gap-3 group min-w-0">
             <img 
               src="/logo.png" 
               alt="Delicias Luvianos Logo" 
-              className="h-14 sm:h-16 w-auto object-contain drop-shadow-md transition-transform duration-300 group-hover:scale-105"
+              className="h-10 sm:h-16 w-auto object-contain drop-shadow-md transition-transform duration-300 group-hover:scale-105 shrink-0"
             />
-            <div className="flex flex-col">
-              <span className="font-extrabold tracking-tight text-lg sm:text-2xl text-amber-400 font-serif leading-none">
+            <div className="flex flex-col min-w-0">
+              <span className="font-extrabold tracking-tight text-sm sm:text-2xl text-amber-400 font-serif leading-none truncate">
                 DELICIAS LUVIANOS
               </span>
-              <span className="text-[10px] sm:text-xs uppercase tracking-widest text-stone-400 font-medium mt-0.5">
-                Austin, Texas • Sabor Auténtico
+              <span className="text-[9px] sm:text-xs uppercase tracking-wider sm:tracking-widest text-stone-400 font-medium mt-0.5 truncate">
+                Austin, TX • Sabor Auténtico
               </span>
             </div>
           </a>
@@ -136,23 +145,33 @@ export default function App() {
               </button>
             </div>
 
-            {/* Call button */}
+            {/* WhatsApp & Call buttons */}
             <a
-              href="tel:5128351894"
+              href={getWhatsAppUrl(lang)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1.5 bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-extrabold px-4 py-2.5 rounded-full text-xs uppercase tracking-wider shadow-lg shadow-emerald-500/20 transition-all"
+            >
+              <WhatsAppIcon className="w-4 h-4" />
+              <span>WhatsApp</span>
+            </a>
+
+            <a
+              href={PHONE_HREF}
               className="flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-extrabold px-4 py-2.5 rounded-full text-xs uppercase tracking-wider shadow-lg shadow-amber-500/20 transition-all"
             >
               <Phone className="w-4 h-4" />
-              <span>{t.hero.callUs}</span>
+              <span>{PHONE_DISPLAY}</span>
             </a>
           </div>
 
           {/* Mobile / Tablet Menu Button & Lang */}
-          <div className="flex xl:hidden items-center gap-3">
-            <div className="flex items-center bg-stone-900 border border-stone-800 rounded-full p-0.5 text-xs">
+          <div className="flex xl:hidden items-center gap-2 shrink-0">
+            <div className="flex items-center bg-stone-900 border border-stone-800 rounded-full p-0.5 text-[11px]">
               <button
                 type="button"
                 onClick={() => setLang('es')}
-                className={`px-2.5 py-0.5 rounded-full font-bold cursor-pointer ${
+                className={`px-2 py-0.5 rounded-full font-bold cursor-pointer ${
                   lang === 'es' ? 'bg-amber-500 text-stone-950' : 'text-stone-400'
                 }`}
               >
@@ -161,7 +180,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setLang('en')}
-                className={`px-2.5 py-0.5 rounded-full font-bold cursor-pointer ${
+                className={`px-2 py-0.5 rounded-full font-bold cursor-pointer ${
                   lang === 'en' ? 'bg-amber-500 text-stone-950' : 'text-stone-400'
                 }`}
               >
@@ -172,16 +191,25 @@ export default function App() {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-xl bg-stone-900 text-stone-300 border border-stone-800 hover:text-amber-400 cursor-pointer"
+              className="p-1.5 sm:p-2 rounded-xl bg-stone-900 text-stone-300 border border-stone-800 hover:text-amber-400 cursor-pointer"
               aria-label="Abrir Menú"
             >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <MenuIcon className="w-6 h-6" />}
+              {mobileMenuOpen ? <X className="w-5 h-5 sm:w-6 sm:h-6" /> : <MenuIcon className="w-5 h-5 sm:w-6 sm:h-6" />}
             </button>
           </div>
         </div>
 
         {/* Mobile Quick-Jump Strip (Thumb-friendly instant navigation on phones) */}
-        <div className="xl:hidden border-t border-stone-800/70 bg-stone-950/95 px-4 py-2 flex items-center gap-2 overflow-x-auto no-scrollbar">
+        <div className="xl:hidden w-full max-w-full min-w-0 border-t border-stone-800/70 bg-stone-950/95 px-3 sm:px-4 py-2 flex items-center gap-2 overflow-x-auto no-scrollbar">
+          <a
+            href={getWhatsAppUrl(lang)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-500 text-stone-950 text-xs font-extrabold"
+          >
+            <WhatsAppIcon className="w-3.5 h-3.5" />
+            <span>WhatsApp</span>
+          </a>
           <a
             href="#especiales"
             className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-300 text-xs font-bold"
@@ -263,19 +291,32 @@ export default function App() {
               <MapPin className="w-4 h-4 text-amber-400" />
               <span>{t.nav.location}</span>
             </a>
-            <a
-              href="tel:5128351894"
-              className="flex items-center justify-center gap-2 w-full bg-amber-500 text-stone-950 font-extrabold py-3 rounded-xl mt-3 text-sm uppercase tracking-wider"
-            >
-              <Phone className="w-4 h-4" />
-              <span>{t.hero.callUs}: (512) 835-1894</span>
-            </a>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
+              <a
+                href={getWhatsAppUrl(lang)}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center justify-center gap-2 w-full bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-extrabold py-3 rounded-xl text-sm uppercase tracking-wider"
+              >
+                <WhatsAppIcon className="w-4 h-4" />
+                <span>{t.hero.whatsappUs}</span>
+              </a>
+              <a
+                href={PHONE_HREF}
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center justify-center gap-2 w-full bg-amber-500 hover:bg-amber-400 text-stone-950 font-extrabold py-3 rounded-xl text-sm uppercase tracking-wider"
+              >
+                <Phone className="w-4 h-4" />
+                <span>{PHONE_DISPLAY}</span>
+              </a>
+            </div>
           </div>
         )}
       </header>
 
       {/* Main Content */}
-      <main className="relative z-10 flex-1">
+      <main className="relative z-10 flex-1 w-full max-w-full min-w-0">
         {/* Hero Section */}
         <section className="relative pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -318,23 +359,26 @@ export default function App() {
                 {/* CTA Buttons */}
                 <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-3">
                   <a
+                    href={getWhatsAppUrl(lang)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-extrabold uppercase tracking-wider text-xs shadow-lg shadow-emerald-500/20 transition-all flex items-center justify-center gap-2"
+                  >
+                    <WhatsAppIcon className="w-4 h-4" />
+                    <span>{t.hero.whatsappUs}</span>
+                  </a>
+                  <a
                     href="#especiales"
                     className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-extrabold uppercase tracking-wider text-xs shadow-lg shadow-amber-500/20 transition-all text-center"
                   >
                     {t.hero.viewTodaySpecial}
                   </a>
                   <a
-                    href="#menu"
-                    className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-stone-900 border border-stone-700 hover:border-amber-400 text-stone-100 font-bold uppercase tracking-wider text-xs transition-all hover:bg-stone-800 text-center"
-                  >
-                    {t.hero.viewMenu}
-                  </a>
-                  <a
-                    href="tel:5128351894"
+                    href={PHONE_HREF}
                     className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-stone-900/90 border border-amber-500/30 hover:border-amber-400 text-amber-300 hover:text-amber-200 font-bold uppercase tracking-wider text-xs transition-all hover:bg-stone-800 flex items-center justify-center gap-2"
                   >
                     <Phone className="w-4 h-4 text-amber-400" />
-                    <span>{t.hero.callUs}</span>
+                    <span>{PHONE_DISPLAY}</span>
                   </a>
                 </div>
 
@@ -493,18 +537,22 @@ export default function App() {
                     </p>
                   </div>
 
-                  <div className="pt-3 border-t border-stone-800/80 flex items-center justify-between">
-                    <span className="text-[11px] text-amber-400/90 font-medium">
-                      {dish.category === 'ninos'
-                        ? (lang === 'es' ? 'Porción infantil sin picante' : 'Mild kid-sized portion')
-                        : (lang === 'es' ? 'Tortillas a mano disponibles' : 'Handmade tortillas available')}
-                    </span>
+                  <div className="pt-3 border-t border-stone-800/80 flex items-center justify-between gap-2">
+                    <a
+                      href={getWhatsAppUrl(lang, dish.name)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-400 hover:text-emerald-300 transition-colors"
+                    >
+                      <WhatsAppIcon className="w-3.5 h-3.5" />
+                      <span>{lang === 'es' ? 'Pedir por WhatsApp' : 'Order on WhatsApp'}</span>
+                    </a>
                     <button
                       type="button"
                       onClick={() => setPreviewImage({ src: dish.image, title: dish.name, desc: dish.description })}
-                      className="text-xs text-stone-300 hover:text-amber-400 underline underline-offset-4 cursor-pointer"
+                      className="text-xs text-stone-300 hover:text-amber-400 underline underline-offset-4 cursor-pointer shrink-0"
                     >
-                      {lang === 'es' ? 'Ver detalle' : 'View details'}
+                      {lang === 'es' ? 'Ver detalle' : 'Details'}
                     </button>
                   </div>
                 </div>
@@ -605,37 +653,46 @@ export default function App() {
             </div>
 
             {/* Address & Quick Contact bar */}
-            <div className="mt-8 p-6 rounded-2xl bg-stone-900/90 border border-stone-800 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div className="mt-8 p-6 rounded-2xl bg-stone-900/90 border border-stone-800 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
               <div className="flex items-center gap-3 text-left">
                 <div className="p-3 rounded-xl bg-amber-500/10 text-amber-400 border border-amber-500/20">
                   <MapPin className="w-6 h-6" />
                 </div>
                 <div>
                   <h4 className="text-sm font-bold text-stone-200">
-                    601 E Rundberg Ln, Austin, TX 78753
+                    {ADDRESS_FULL}
                   </h4>
                   <p className="text-xs text-stone-400">
                     {lang === 'es'
-                      ? 'Ambiente casual, estacionamiento disponible y mesas al aire libre cubiertas.'
-                      : 'Casual family dining, on-site parking available, and covered outdoor patio seating.'}
+                      ? 'Ordena para llevar por WhatsApp o teléfono • Tortillas hechas a mano.'
+                      : 'Order takeout via WhatsApp or phone • Fresh handmade tortillas.'}
                   </p>
                 </div>
               </div>
 
-              <div className="flex items-center gap-3 w-full md:w-auto">
+              <div className="flex flex-wrap items-center gap-3 w-full lg:w-auto">
                 <a
-                  href="https://maps.google.com/?q=601+E+Rundberg+Ln,+Austin,+TX+78753"
+                  href={getWhatsAppUrl(lang)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 md:flex-none text-center px-5 py-2.5 rounded-xl bg-stone-800 hover:bg-stone-700 text-stone-200 text-xs font-bold uppercase tracking-wider transition-colors border border-stone-700"
+                  className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-stone-950 text-xs font-extrabold uppercase tracking-wider transition-colors"
                 >
-                  {lang === 'es' ? 'Ver en Google Maps' : 'View on Google Maps'}
+                  <WhatsAppIcon className="w-4 h-4" />
+                  <span>WhatsApp</span>
                 </a>
                 <a
-                  href="tel:5128351894"
-                  className="flex-1 md:flex-none text-center px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 text-xs font-extrabold uppercase tracking-wider transition-colors shadow"
+                  href={PHONE_HREF}
+                  className="flex-1 sm:flex-none text-center px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 text-xs font-extrabold uppercase tracking-wider transition-colors shadow"
                 >
-                  (512) 835-1894
+                  {PHONE_DISPLAY}
+                </a>
+                <a
+                  href={MAPS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full sm:w-auto text-center px-5 py-2.5 rounded-xl bg-stone-800 hover:bg-stone-700 text-stone-200 text-xs font-bold uppercase tracking-wider transition-colors border border-stone-700"
+                >
+                  {lang === 'es' ? 'Ver en Google Maps' : 'View on Google Maps'}
                 </a>
               </div>
             </div>
@@ -697,11 +754,11 @@ export default function App() {
               <p className="text-stone-300 text-sm leading-relaxed">
                 {lang === 'es' ? (
                   <>
-                    Ubicados en <strong className="text-amber-400">601 E Rundberg Ln</strong>. Servimos guisos caseros tradicionales, tacos con tortilla a mano, caldos y mariscos con la hospitalidad que nos distingue.
+                    Ubicados en <strong className="text-amber-400">{ADDRESS_STREET}</strong>. Servimos guisos caseros tradicionales, tacos con tortilla a mano, caldos y mariscos con la hospitalidad que nos distingue.
                   </>
                 ) : (
                   <>
-                    Located at <strong className="text-amber-400">601 E Rundberg Ln</strong>. Serving traditional homestyle stews, fresh handmade tortilla tacos, broths, and seafood with genuine hospitality.
+                    Located at <strong className="text-amber-400">{ADDRESS_STREET}</strong>. Serving traditional homestyle stews, fresh handmade tortilla tacos, broths, and seafood with genuine hospitality.
                   </>
                 )}
               </p>
@@ -713,7 +770,7 @@ export default function App() {
                     <h4 className="text-sm font-bold text-stone-200">
                       {lang === 'es' ? 'Dirección Oficial' : 'Official Address'}
                     </h4>
-                    <p className="text-xs text-stone-400">601 E Rundberg Ln, Austin, TX 78753</p>
+                    <p className="text-xs text-stone-400">{ADDRESS_FULL}</p>
                   </div>
                 </div>
 
@@ -721,9 +778,9 @@ export default function App() {
                   <Phone className="w-5 h-5 text-amber-400 shrink-0 mt-1" />
                   <div>
                     <h4 className="text-sm font-bold text-stone-200">
-                      {lang === 'es' ? 'Teléfono para Pedidos' : 'Order Phone Line'}
+                      {lang === 'es' ? 'Teléfono y WhatsApp para Pedidos' : 'Phone & WhatsApp Order Line'}
                     </h4>
-                    <p className="text-xs text-stone-400">(512) 835-1894</p>
+                    <p className="text-xs text-stone-300 font-semibold">{PHONE_DISPLAY}</p>
                   </div>
                 </div>
 
@@ -735,8 +792,8 @@ export default function App() {
                     </h4>
                     <p className="text-xs text-stone-400">
                       {lang === 'es'
-                        ? 'Comer en el lugar (terraza techada) o Para llevar (Takeout).'
-                        : 'Dine-in (covered outdoor patio) or Takeout.'}
+                        ? 'Ordena para llevar (Takeout) o disfruta en nuestra terraza techada.'
+                        : 'Order for Takeout or dine in our covered outdoor patio.'}
                     </p>
                   </div>
                 </div>
@@ -744,18 +801,28 @@ export default function App() {
 
               <div className="pt-4 flex flex-wrap gap-3">
                 <a
-                  href="https://maps.google.com/?q=601+E+Rundberg+Ln,+Austin,+TX+78753"
+                  href={getWhatsAppUrl(lang)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-extrabold uppercase tracking-wider text-xs shadow-lg transition-colors"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-extrabold uppercase tracking-wider text-xs shadow-lg transition-colors"
                 >
-                  {lang === 'es' ? 'Cómo Llegar (Google Maps)' : 'Get Directions (Google Maps)'}
+                  <WhatsAppIcon className="w-4 h-4" />
+                  <span>{t.hero.whatsappUs}</span>
                 </a>
                 <a
-                  href="tel:5128351894"
+                  href={PHONE_HREF}
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-extrabold uppercase tracking-wider text-xs shadow-lg transition-colors"
+                >
+                  <Phone className="w-4 h-4" />
+                  <span>{PHONE_DISPLAY}</span>
+                </a>
+                <a
+                  href={MAPS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="px-6 py-3 rounded-xl bg-stone-900 border border-stone-700 hover:border-amber-400 text-stone-200 text-xs font-bold uppercase tracking-wider transition-colors"
                 >
-                  {lang === 'es' ? 'Llamar al Restaurante' : 'Call Restaurant'}
+                  {lang === 'es' ? 'Cómo Llegar (Maps)' : 'Get Directions (Maps)'}
                 </a>
               </div>
             </div>
@@ -764,7 +831,7 @@ export default function App() {
             <div className="lg:col-span-7 h-96 rounded-2xl overflow-hidden border border-stone-800 shadow-2xl relative">
               <iframe
                 title="Delicias Luvianos Ubicación"
-                src="https://maps.google.com/maps?q=601%20E%20Rundberg%20Ln,%20Austin,%20TX%2078753&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                src={MAPS_EMBED_URL}
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
@@ -820,12 +887,26 @@ export default function App() {
             </nav>
 
             <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-              <p>© {new Date().getFullYear()} Delicias Luvianos • 601 E Rundberg Ln, Austin, TX 78753. {t.footer.rights}</p>
+              <p>© 2026 Delicias Luvianos • {ADDRESS_FULL} • {PHONE_DISPLAY}. {t.footer.rights}</p>
               <p>{lang === 'es' ? 'Diseñado con pasión para Delicias Luvianos' : 'Crafted with passion for Delicias Luvianos'}</p>
             </div>
           </div>
         </div>
       </footer>
+
+      {/* Floating Direct WhatsApp Button (stacked cleanly above AudioPlayer) */}
+      <a
+        href={getWhatsAppUrl(lang)}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={lang === 'es' ? 'Ordenar por WhatsApp al (512) 550-5835' : 'Order on WhatsApp at (512) 550-5835'}
+        className="fixed bottom-20 right-4 sm:bottom-22 sm:right-6 z-40 inline-flex items-center gap-2 rounded-full bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-extrabold px-4 py-3 shadow-xl shadow-emerald-950/50 transition-all"
+      >
+        <WhatsAppIcon className="w-5 h-5 shrink-0" />
+        <span className="text-xs uppercase tracking-wider font-extrabold">
+          WhatsApp
+        </span>
+      </a>
 
       {/* Floating Audio Player (Music only, no video, no YouTube) */}
       <AudioPlayer lang={lang} />
