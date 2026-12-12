@@ -94,7 +94,7 @@ export const menuData = {
               name: "Pozole Rojo Tradicional",
               badge: "Jueves Pozolero",
               featured: true,
-              image: "/dishes/pozole.png",
+              image: "/dishes/pozole.png?v=2",
               description: "El ritual de cada jueves: maíz cacahuazintle reventado y carne suave de puerco en caldillo rojo profundo, servido con lechuga, rábanos, cebolla, orégano, limón, tostadas y taquitos dorados.",
               highlights: ["Guarnición completa", "Con tostadas y taquitos", "Receta guerrerense"]
             }
@@ -119,7 +119,7 @@ export const menuData = {
               id: "esp-viernes-verdolagas",
               name: "Costillas en Salsa con Verdolagas",
               badge: "Guiso de Campo",
-              image: "/dishes/Costillas de puerco con Verdolagas.png",
+              image: "/dishes/Costillas de puerco con Verdolagas.png?v=2",
               description: "Costillitas de cerdo suaves bañadas en salsa casera con verdolagas frescas, acompañadas de arroz mexicano y frijoles con queso fresco.",
               highlights: ["Verdolagas frescas", "Arroz y frijoles", "Tortillas a mano"]
             }
@@ -152,8 +152,8 @@ export const menuData = {
               id: "esp-sabado-menudo",
               name: "Menudo Rojo Tradicional",
               badge: "Fin de Semana",
-              image: "/dishes/menudo.png",
-              description: "Menudo rojo bien caliente desde las 7:00 AM en caldillo de chile guajillo, servido con cebolla picada, cilantro, orégano, limón y tortillas a mano.",
+              image: "/dishes/menudo.png?v=2",
+              description: "Menudo rojo bien caliente desde las 7:00 AM en caldillo tradicional, acompañado de cebolla picada, cilantro fresco, chile verde, limones y tortillas hechas a mano.",
               highlights: ["Desde las 7:00 AM", "Calientito", "Tortillas a mano"]
             }
           ]
@@ -185,7 +185,7 @@ export const menuData = {
               id: "esp-domingo-menudo",
               name: "Menudo Dominical",
               badge: "Desde las 6:00 AM",
-              image: "/dishes/menudo.png",
+              image: "/dishes/menudo.png?v=2",
               description: "El clásico menudo rojo de domingo preparado a fuego lento toda la noche, acompañado de tortillas recién palmeadas, limón, cebolla y orégano.",
               highlights: ["Abierto 6:00 AM", "Para comer o llevar", "Tortillas a mano"]
             }
@@ -256,6 +256,26 @@ export const menuData = {
         "Ambiente 100% familiar y casual"
       ]
     },
+    meatsBanner: {
+      title: "Carnes al Gusto para tus Antojitos",
+      subtitle: "Elige cualquiera de nuestras carnes para tus tacos, pambazos, tortas, gorditas, sopes, huaraches, burritos, quesadillas y gringas:",
+      list: [
+        "Adobada",
+        "Cecina",
+        "Bistec",
+        "Chorizo",
+        "Pastor",
+        "Fajita de Res",
+        "Fajita de Pollo",
+        "Tripa",
+        "Carnitas",
+        "Campechano",
+        "Barbacoa",
+        "Chicharrón",
+        "Tinga Roja",
+        "Tinga Verde"
+      ]
+    },
     categories: [
       { id: "all", name: "Todos los Platillos" },
       { id: "especialidades", name: "Guisos & Especialidades" },
@@ -309,7 +329,7 @@ export const menuData = {
         id: "costillas-verdolagas",
         name: "Costillas de Puerco con Verdolagas",
         category: "especialidades",
-        image: "/dishes/Costillas de puerco con Verdolagas.png",
+        image: "/dishes/Costillas de puerco con Verdolagas.png?v=2",
         description: "Suaves costillitas de cerdo bañadas en salsa casera con verdolagas frescas, arroz y frijoles. El auténtico sabor de campo.",
         tags: ["Especial Viernes", "Casero"]
       },
@@ -349,7 +369,7 @@ export const menuData = {
         id: "pozole",
         name: "Pozole Rojo Estilo Guerrero",
         category: "sopas",
-        image: "/dishes/pozole.png",
+        image: "/dishes/pozole.png?v=2",
         description: "Tradicional pozole rojo de los jueves con maíz cacahuazintle y carne de puerco, servido con lechuga, rábanos, cebolla, limón, tostadas y taquitos.",
         tags: ["Especial Jueves", "Jueves Pozolero"]
       },
@@ -357,8 +377,8 @@ export const menuData = {
         id: "menudo",
         name: "Menudo Rojo Tradicional",
         category: "sopas",
-        image: "/dishes/menudo.png",
-        description: "Reconfortante menudo rojo de sábado y domingo en caldillo de guajillo con maíz, cebolla, cilantro, orégano, limón y tortillas a mano.",
+        image: "/dishes/menudo.png?v=2",
+        description: "Reconfortante menudo rojo de sábado y domingo acompañado de cebolla picada, cilantro fresco, chile verde, limones y tortillas recién hechas a mano.",
         tags: ["Sábado y Domingo", "Fin de Semana"]
       },
       {
@@ -390,95 +410,95 @@ export const menuData = {
         name: "Tacos con Tortilla a Mano",
         category: "antojitos",
         image: "/dishes/TACOS.png",
-        description: "Servidos en generosa tortilla de maíz recién palmeada, rellenos de tu carne favorita con cebolla picada, cilantro y limones.",
-        tags: ["Más Vendido"]
+        description: "Servidos en generosa tortilla de maíz recién hecha a mano, rellenos con la carne de tu elección, cebolla picada, cilantro fresco y limones.",
+        tags: ["Más Vendido", "Carne a Elección"]
       },
       {
         id: "burrito",
         name: "Burrito Gigante",
         category: "antojitos",
         image: "/dishes/burrito.png",
-        description: "Enorme tortilla de harina rellena de carne al gusto, frijoles, arroz, lechuga, queso y crema.",
-        tags: ["Generoso"]
+        description: "Gran tortilla de harina calientita rellena con la carne de tu elección, frijoles, arroz, lechuga fresca, queso y crema.",
+        tags: ["Generoso", "Carne a Elección"]
       },
       {
         id: "huarache",
         name: "Huarache Preparado",
         category: "antojitos",
         image: "/dishes/Huarache.png",
-        description: "Base alargada de masa de maíz frita rellena de frijoles, cubierta de carne, lechuga fresca, queso fresco y crema.",
-        tags: ["Tradicional"]
+        description: "Base alargada de masa de maíz hecha a mano con frijoles, servida con la carne de tu elección, lechuga fresca, queso fresco y crema.",
+        tags: ["Tradicional", "Carne a Elección"]
       },
       {
         id: "sopes",
         name: "Sopes Caseros",
         category: "antojitos",
         image: "/dishes/sopes.png",
-        description: "Masa gruesa pellizcada a los lados con frijoles refritos, carne a elegir, lechuga rallada, queso cotija y crema.",
-        tags: ["Antojito"]
+        description: "Sopes de masa gruesa hechos a mano con frijoles refritos, la carne de tu elección, lechuga rallada, queso fresco y crema.",
+        tags: ["Hechos a Mano", "Carne a Elección"]
       },
       {
         id: "gordita",
         name: "Gorditas Rellenas",
         category: "antojitos",
         image: "/dishes/gordita.png",
-        description: "Gorditas de maíz hechas a mano rellenas de guisados tradicionales o carne asada con queso.",
-        tags: ["A Mano"]
+        description: "Gorditas de maíz recién hechas a mano rellenas con la carne de tu elección, frijoles, lechuga, queso y crema.",
+        tags: ["A Mano", "Carne a Elección"]
       },
       {
         id: "gringa",
-        name: "Gringas de Pastor",
+        name: "Gringa Preparada",
         category: "antojitos",
         image: "/dishes/gringa.png",
-        description: "Doble tortilla de harina con carne al pastor sazonada, queso fundido y piña asada.",
-        tags: ["Con Queso Fundido"]
+        description: "Tortilla de harina doradita al comal con abundante queso fundido y la carne de tu elección (pastor, bistec, fajita, adobada y más).",
+        tags: ["Queso Fundido", "Carne a Elección"]
       },
       {
         id: "pambazo",
         name: "Pambazo Tradicional",
         category: "antojitos",
         image: "/dishes/pambazo.png",
-        description: "Pan bañado en salsa de chile guajillo, doradito y relleno de papas con chorizo, lechuga, queso y crema.",
-        tags: ["Especial"]
+        description: "Pan bañado en salsa de chile guajillo y doradito al comal, relleno con la carne de tu elección (o tradicional de papas con chorizo), lechuga, queso y crema.",
+        tags: ["Carne a Elección", "Especial"]
       },
       {
         id: "torta",
         name: "Torta Mexicana",
         category: "antojitos",
         image: "/dishes/torta.png",
-        description: "Pan telera calientito untado con frijoles y mayonesa, con carne a tu elección, aguacate, jitomate y jalapeños.",
-        tags: ["Clásico"]
+        description: "Pan telera calientito con frijoles y mayonesa, preparado con la carne de tu elección, aguacate, jitomate, lechuga y jalapeños.",
+        tags: ["Clásico", "Carne a Elección"]
       },
       {
         id: "tostada",
         name: "Tostadas Preparadas",
         category: "antojitos",
         image: "/dishes/tostada.png",
-        description: "Crujiente tortilla dorada con frijoles, pollo o carne deshebrada, abundante lechuga, jitomate, aguacate y queso.",
-        tags: ["Crujiente"]
+        description: "Crujiente tortilla dorada con frijoles, la carne de tu elección, abundante lechuga fresca, jitomate, aguacate, queso y crema.",
+        tags: ["Crujiente", "Carne a Elección"]
       },
       {
         id: "enchiladas-verdes",
         name: "Enchiladas Verdes",
         category: "antojitos",
         image: "/dishes/enchiladas verdes.png",
-        description: "Rellenas de pollo y bañadas en salsa verde de tomatillo tatemada, gratinadas con queso y crema fresca.",
-        tags: ["Recomendado"]
+        description: "Tortillas bañadas en salsa verde de tomatillo tatemada, rellenas de pollo o la carne de tu elección, con lechuga, queso fresco y crema.",
+        tags: ["Recomendado", "Carne a Elección"]
       },
       {
         id: "enchiladas-rojas",
         name: "Enchiladas Rojas",
         category: "antojitos",
         image: "/dishes/enchiladas-rojas.png",
-        description: "Tradicionales enchiladas bañadas en suave adobo rojo de chiles secos, servidas con lechuga, cebolla y queso.",
-        tags: ["Sabor de Casa"]
+        description: "Tradicionales enchiladas bañadas en adobo rojo casero de chiles secos, rellenas con la carne de tu elección, lechuga, queso y crema.",
+        tags: ["Sabor de Casa", "Carne a Elección"]
       },
       {
         id: "flautas",
         name: "Flautas Crujientes",
         category: "antojitos",
         image: "/dishes/flautas.png",
-        description: "Tacos dorados y crujientes rellenos de pollo deshebrado, bañados en crema, queso, lechuga y aguacate.",
+        description: "Tacos dorados bien crujientes rellenos de pollo o carne a elegir, servidos con lechuga fresca, crema, queso y aguacate.",
         tags: ["Crujientes"]
       },
       {
@@ -486,16 +506,16 @@ export const menuData = {
         name: "Quesadilla Especial",
         category: "antojitos",
         image: "/dishes/quesadilla espacial.png",
-        description: "Tortilla de maíz recién hecha a mano doblada con queso derretido y tu carne favorita o guisado.",
-        tags: ["Hecha a Mano"]
+        description: "Tortilla grande de maíz recién hecha a mano al comal con queso fundido y la carne de tu elección.",
+        tags: ["Hecha a Mano", "Carne a Elección"]
       },
       {
         id: "quesadillas-doradas",
         name: "Quesadillas Doradas",
         category: "antojitos",
         image: "/dishes/quesadillas doradas.png",
-        description: "Empanaditas de maíz fritas crujientes rellenas de queso derretido, papa o pollo.",
-        tags: ["Crujiente"]
+        description: "Quesadillas de masa de maíz fritas y crujientes rellenas de queso con la carne de tu elección, servidas con lechuga, crema y queso.",
+        tags: ["Crujientes", "Carne a Elección"]
       },
       {
         id: "aguachiles",
@@ -674,7 +694,7 @@ export const menuData = {
               name: "Traditional Red Pozole (Pozole Rojo)",
               badge: "Pozole Thursday",
               featured: true,
-              image: "/dishes/pozole.png",
+              image: "/dishes/pozole.png?v=2",
               description: "A true Guerrero Thursday tradition: tender pork and plump hominy simmered in deep red guajillo broth, served with crisp lettuce, radishes, onion, oregano, lime, tostadas, and crispy rolled taquitos.",
               highlights: ["Full garnish platter", "Tostadas & crispy taquitos", "Thursday exclusive"]
             }
@@ -699,7 +719,7 @@ export const menuData = {
               id: "esp-viernes-verdolagas",
               name: "Pork Ribs with Verdolagas (Purslane)",
               badge: "Country Stew",
-              image: "/dishes/Costillas de puerco con Verdolagas.png",
+              image: "/dishes/Costillas de puerco con Verdolagas.png?v=2",
               description: "Succulent pork ribs simmered in savory salsa with fresh purslane greens (verdolagas), served alongside Mexican rice and beans with queso fresco.",
               highlights: ["Fresh purslane greens", "Rice & beans", "Handmade tortillas"]
             }
@@ -732,8 +752,8 @@ export const menuData = {
               id: "esp-sabado-menudo",
               name: "Traditional Red Menudo",
               badge: "Weekend Classic",
-              image: "/dishes/menudo.png",
-              description: "Steaming red guajillo honeycomb tripe and hominy soup ready from 7:00 AM, served with diced onion, cilantro, oregano, lime, and handmade tortillas.",
+              image: "/dishes/menudo.png?v=2",
+              description: "Steaming traditional red Menudo ready from 7:00 AM, served with a fresh side of diced onion, cilantro, chopped green serrano chile, limes, and handmade tortillas.",
               highlights: ["Ready at 7:00 AM", "Piping hot", "Handmade tortillas"]
             }
           ]
@@ -765,7 +785,7 @@ export const menuData = {
               id: "esp-domingo-menudo",
               name: "Sunday Morning Menudo",
               badge: "From 6:00 AM",
-              image: "/dishes/menudo.png",
+              image: "/dishes/menudo.png?v=2",
               description: "Classic overnight-simmered red Menudo ready at 6:00 AM sharp, served with freshly pressed corn tortillas, lime, diced onion, and oregano.",
               highlights: ["Open 6:00 AM", "Dine-in or Takeout", "Handmade tortillas"]
             }
@@ -836,6 +856,26 @@ export const menuData = {
         "Casual Family-Friendly Environment"
       ]
     },
+    meatsBanner: {
+      title: "Choice of Meats (Carnes al Gusto)",
+      subtitle: "Choose any of our freshly prepared meats for your tacos, pambazos, tortas, gorditas, sopes, huaraches, burritos, quesadillas, and gringas:",
+      list: [
+        "Adobada (Marinated Pork)",
+        "Cecina (Salted Beef)",
+        "Bistec (Grilled Steak)",
+        "Chorizo",
+        "Al Pastor",
+        "Beef Fajita",
+        "Chicken Fajita",
+        "Tripa (Crispy Tripe)",
+        "Carnitas",
+        "Campechano (Mixed)",
+        "Barbacoa",
+        "Chicharrón",
+        "Red Chicken Tinga",
+        "Green Chicken Tinga"
+      ]
+    },
     categories: [
       { id: "all", name: "All Dishes" },
       { id: "especialidades", name: "Specialties & Stews" },
@@ -889,7 +929,7 @@ export const menuData = {
         id: "costillas-verdolagas",
         name: "Pork Ribs with Verdolagas (Purslane)",
         category: "especialidades",
-        image: "/dishes/Costillas de puerco con Verdolagas.png",
+        image: "/dishes/Costillas de puerco con Verdolagas.png?v=2",
         description: "Tender pork ribs simmered in savory salsa with fresh purslane greens, rice, and beans. Pure country-style Mexican home cooking.",
         tags: ["Friday Special", "Homestyle"]
       },
@@ -929,7 +969,7 @@ export const menuData = {
         id: "pozole",
         name: "Guerrero-Style Red Pozole",
         category: "sopas",
-        image: "/dishes/pozole.png",
+        image: "/dishes/pozole.png?v=2",
         description: "Our Thursday Pozole tradition: tender pork and hominy in deep red guajillo broth with lettuce, radishes, onion, lime, tostadas, and crispy taquitos.",
         tags: ["Thursday Special", "Pozole Thursday"]
       },
@@ -937,8 +977,8 @@ export const menuData = {
         id: "menudo",
         name: "Traditional Red Menudo",
         category: "sopas",
-        image: "/dishes/menudo.png",
-        description: "Weekend red guajillo honeycomb tripe and hominy soup served Saturday and Sunday mornings with onion, cilantro, oregano, lime, and handmade tortillas.",
+        image: "/dishes/menudo.png?v=2",
+        description: "Weekend traditional red honeycomb tripe Menudo served Saturday and Sunday mornings with diced onion, fresh cilantro, chopped green chile, limes, and handmade tortillas.",
         tags: ["Sat & Sun Special", "Weekend"]
       },
       {
@@ -970,95 +1010,95 @@ export const menuData = {
         name: "Handmade Tortilla Tacos",
         category: "antojitos",
         image: "/dishes/TACOS.png",
-        description: "Served on freshly pressed warm corn tortillas, filled with your favorite choice of meat, chopped onions, fresh cilantro, and lime wedges.",
-        tags: ["Best Seller"]
+        description: "Served on freshly pressed warm corn tortillas, filled with your choice of meat, chopped onions, fresh cilantro, and lime wedges.",
+        tags: ["Best Seller", "Choice of Meat"]
       },
       {
         id: "burrito",
         name: "Jumbo Mexican Burrito",
         category: "antojitos",
         image: "/dishes/burrito.png",
-        description: "A warm oversized flour tortilla packed with beans, rice, melted cheese, shredded lettuce, crema, and seasoned meat.",
-        tags: ["Generous"]
+        description: "Warm oversized flour tortilla filled with your choice of meat, beans, rice, melted cheese, crisp lettuce, and crema.",
+        tags: ["Generous", "Choice of Meat"]
       },
       {
         id: "huarache",
         name: "Artisanal Huarache",
         category: "antojitos",
         image: "/dishes/Huarache.png",
-        description: "Oblong fried masa cake stuffed with refried beans, crowned with grilled meat, crisp lettuce, queso fresco, and drizzle of crema.",
-        tags: ["Traditional"]
+        description: "Oblong handmade masa base with refried beans, topped with your choice of meat, crisp lettuce, queso fresco, and Mexican crema.",
+        tags: ["Traditional", "Choice of Meat"]
       },
       {
         id: "sopes",
         name: "Homestyle Sopes",
         category: "antojitos",
         image: "/dishes/sopes.png",
-        description: "Thick hand-pinched corn cakes spread with refried beans, choice of meat, shredded lettuce, cotija cheese, and crema.",
-        tags: ["Street Food"]
+        description: "Thick hand-pinched corn masa cakes topped with refried beans, your choice of meat, shredded lettuce, queso fresco, and crema.",
+        tags: ["Handmade", "Choice of Meat"]
       },
       {
         id: "gordita",
         name: "Stuffed Masa Gorditas",
         category: "antojitos",
         image: "/dishes/gordita.png",
-        description: "Piping-hot homemade corn pockets stuffed with traditional stews or grilled beef and melting cheese.",
-        tags: ["Handcrafted"]
+        description: "Piping-hot handmade corn pockets stuffed with your choice of meat, beans, lettuce, cheese, and crema.",
+        tags: ["Handcrafted", "Choice of Meat"]
       },
       {
         id: "gringa",
-        name: "Al Pastor Gringas",
+        name: "Mexican Gringa",
         category: "antojitos",
         image: "/dishes/gringa.png",
-        description: "Double flour tortilla layered with marinated al pastor pork, melted Oaxaca cheese, and sweet grilled pineapple.",
-        tags: ["Melted Cheese"]
+        description: "Griddled flour tortilla layered with melted cheese and your choice of meat (al pastor, steak, fajita, adobada, and more).",
+        tags: ["Melted Cheese", "Choice of Meat"]
       },
       {
         id: "pambazo",
         name: "Authentic Pambazo",
         category: "antojitos",
         image: "/dishes/pambazo.png",
-        description: "Fluffy roll dipped in vibrant guajillo pepper sauce, toasted on the griddle and stuffed with potatoes, chorizo, crema, and cheese.",
-        tags: ["Special"]
+        description: "Fluffy roll dipped in guajillo chile sauce and toasted on the griddle, filled with your choice of meat (or classic potatoes & chorizo), lettuce, crema, and cheese.",
+        tags: ["Choice of Meat", "Special"]
       },
       {
         id: "torta",
         name: "Classic Mexican Torta",
         category: "antojitos",
         image: "/dishes/torta.png",
-        description: "Toasted telera bread with beans, mayo, choice of grilled meat, creamy avocado slices, tomato, and pickled jalapeños.",
-        tags: ["Classic"]
+        description: "Toasted telera bread with beans and mayo, loaded with your choice of meat, fresh avocado, tomato, lettuce, and pickled jalapeños.",
+        tags: ["Classic", "Choice of Meat"]
       },
       {
         id: "tostada",
         name: "Crispy Tostadas",
         category: "antojitos",
         image: "/dishes/tostada.png",
-        description: "Crunchy fried corn tortilla topped with refried beans, shredded chicken or beef, iceberg lettuce, tomato, avocado, and cotija cheese.",
-        tags: ["Crunchy"]
+        description: "Crunchy fried corn tortilla topped with refried beans, your choice of meat, crisp lettuce, tomato, avocado, cheese, and crema.",
+        tags: ["Crunchy", "Choice of Meat"]
       },
       {
         id: "enchiladas-verdes",
-        name: "Green Enchiladas Suizas",
+        name: "Green Tomatillo Enchiladas",
         category: "antojitos",
         image: "/dishes/enchiladas verdes.png",
-        description: "Rolled tortillas filled with shredded chicken, smothered in roasted green tomatillo salsa, broiled cheese, and sour cream.",
-        tags: ["Recommended"]
+        description: "Corn tortillas bathed in roasted green tomatillo salsa, filled with chicken or your choice of meat, topped with lettuce, queso fresco, and crema.",
+        tags: ["Recommended", "Choice of Meat"]
       },
       {
         id: "enchiladas-rojas",
         name: "Red Chile Enchiladas",
         category: "antojitos",
         image: "/dishes/enchiladas-rojas.png",
-        description: "Tortillas dipped in gentle dried red chile sauce, filled with chicken or queso fresco, served with diced onions and sour cream.",
-        tags: ["Comfort Food"]
+        description: "Tortillas dipped in homemade dried red chile sauce, filled with your choice of meat, served with crisp lettuce, queso fresco, and crema.",
+        tags: ["Homestyle", "Choice of Meat"]
       },
       {
         id: "flautas",
         name: "Crispy Taquitos / Flautas",
         category: "antojitos",
         image: "/dishes/flautas.png",
-        description: "Golden fried rolled corn tortillas filled with seasoned chicken, garnished with cool lettuce, tomato slices, crema, and cotija cheese.",
+        description: "Golden fried rolled corn tortillas filled with shredded chicken or meat of your choice, garnished with lettuce, crema, cheese, and avocado.",
         tags: ["Extra Crispy"]
       },
       {
@@ -1066,16 +1106,16 @@ export const menuData = {
         name: "Special Handmade Quesadilla",
         category: "antojitos",
         image: "/dishes/quesadilla espacial.png",
-        description: "Large fresh corn masa pressed on the spot, filled with real Mexican melting cheese and savory grilled meats or stews.",
-        tags: ["Handmade"]
+        description: "Large fresh corn masa tortilla pressed by hand on the griddle, filled with melted cheese and your choice of meat.",
+        tags: ["Handmade", "Choice of Meat"]
       },
       {
         id: "quesadillas-doradas",
         name: "Fried Golden Quesadillas",
         category: "antojitos",
         image: "/dishes/quesadillas doradas.png",
-        description: "Deep fried corn turnover pockets stuffed with molten cheese, potato, or shredded chicken.",
-        tags: ["Crispy"]
+        description: "Crispy golden fried corn masa turnovers stuffed with melted cheese and your choice of meat, served with lettuce, crema, and cheese.",
+        tags: ["Crispy", "Choice of Meat"]
       },
       {
         id: "aguachiles",

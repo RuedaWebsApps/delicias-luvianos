@@ -69,66 +69,66 @@ export default function App() {
       <header className="sticky top-0 z-40 w-full max-w-full bg-stone-950/90 backdrop-blur-md border-b border-stone-800/80">
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2">
           {/* Logo & Brand */}
-          <a href="#" className="flex items-center gap-2 sm:gap-3 group min-w-0">
+          <a href="#" className="flex items-center gap-2 sm:gap-3 group min-w-0 sm:shrink-0">
             <img 
               src="/logo.png" 
               alt="Delicias Luvianos Logo" 
-              className="h-10 sm:h-16 w-auto object-contain drop-shadow-md transition-transform duration-300 group-hover:scale-105 shrink-0"
+              className="h-10 sm:h-14 2xl:h-16 w-auto object-contain drop-shadow-md transition-transform duration-300 group-hover:scale-105 shrink-0"
             />
             <div className="flex flex-col min-w-0">
-              <span className="font-extrabold tracking-tight text-sm sm:text-2xl text-amber-400 font-serif leading-none truncate">
+              <span className="font-extrabold tracking-tight text-sm sm:text-xl 2xl:text-2xl text-amber-400 font-serif leading-none truncate sm:overflow-visible">
                 DELICIAS LUVIANOS
               </span>
-              <span className="text-[9px] sm:text-xs uppercase tracking-wider sm:tracking-widest text-stone-400 font-medium mt-0.5 truncate">
+              <span className="text-[9px] sm:text-[11px] uppercase tracking-wider sm:tracking-widest text-stone-400 font-medium mt-0.5 truncate sm:overflow-visible">
                 Austin, TX • Sabor Auténtico
               </span>
             </div>
           </a>
 
           {/* Desktop Nav Actions */}
-          <div className="hidden xl:flex items-center gap-5">
+          <div className="hidden xl:flex items-center gap-3.5 shrink-0">
             <a 
               href="#especiales" 
-              className="text-stone-200 hover:text-amber-400 font-semibold text-sm transition-colors flex items-center gap-1.5"
+              className="whitespace-nowrap text-stone-200 hover:text-amber-400 font-semibold text-xs 2xl:text-sm transition-colors flex items-center gap-1.5"
             >
-              <CalendarHeart className="w-4 h-4 text-amber-400" />
+              <CalendarHeart className="w-4 h-4 text-amber-400 shrink-0" />
               {t.nav.specials}
             </a>
             <a 
               href="#menu" 
-              className="text-stone-300 hover:text-amber-400 font-medium text-sm transition-colors flex items-center gap-1.5"
+              className="whitespace-nowrap text-stone-300 hover:text-amber-400 font-medium text-xs 2xl:text-sm transition-colors flex items-center gap-1.5"
             >
-              <UtensilsCrossed className="w-4 h-4 text-amber-500" />
+              <UtensilsCrossed className="w-4 h-4 text-amber-500 shrink-0" />
               {t.nav.menu}
             </a>
             <a 
               href="#ninos" 
-              className="text-stone-300 hover:text-amber-400 font-medium text-sm transition-colors flex items-center gap-1.5"
+              className="whitespace-nowrap text-stone-300 hover:text-amber-400 font-medium text-xs 2xl:text-sm transition-colors flex items-center gap-1.5"
             >
-              <Smile className="w-4 h-4 text-rose-400" />
+              <Smile className="w-4 h-4 text-rose-400 shrink-0" />
               {t.nav.kids}
             </a>
             <a 
               href="#horarios" 
-              className="text-stone-300 hover:text-amber-400 font-medium text-sm transition-colors flex items-center gap-1.5"
+              className="whitespace-nowrap text-stone-300 hover:text-amber-400 font-medium text-xs 2xl:text-sm transition-colors flex items-center gap-1.5"
             >
-              <Clock className="w-4 h-4 text-amber-500" />
+              <Clock className="w-4 h-4 text-amber-500 shrink-0" />
               {t.nav.hours}
             </a>
             <a 
               href="#ubicacion" 
-              className="text-stone-300 hover:text-amber-400 font-medium text-sm transition-colors flex items-center gap-1.5"
+              className="whitespace-nowrap text-stone-300 hover:text-amber-400 font-medium text-xs 2xl:text-sm transition-colors flex items-center gap-1.5"
             >
-              <MapPin className="w-4 h-4 text-amber-500" />
+              <MapPin className="w-4 h-4 text-amber-500 shrink-0" />
               {t.nav.location}
             </a>
 
             {/* Language Switcher */}
-            <div className="flex items-center bg-stone-900 border border-stone-700/60 rounded-full p-1 text-xs">
+            <div className="flex items-center bg-stone-900 border border-stone-700/60 rounded-full p-1 text-xs shrink-0">
               <button
                 type="button"
                 onClick={() => setLang('es')}
-                className={`px-3 py-1 rounded-full font-semibold transition-all cursor-pointer ${
+                className={`px-2.5 py-1 rounded-full font-semibold transition-all cursor-pointer ${
                   lang === 'es' ? 'bg-amber-500 text-stone-950 shadow' : 'text-stone-400 hover:text-stone-200'
                 }`}
               >
@@ -137,7 +137,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setLang('en')}
-                className={`px-3 py-1 rounded-full font-semibold transition-all cursor-pointer ${
+                className={`px-2.5 py-1 rounded-full font-semibold transition-all cursor-pointer ${
                   lang === 'en' ? 'bg-amber-500 text-stone-950 shadow' : 'text-stone-400 hover:text-stone-200'
                 }`}
               >
@@ -150,17 +150,17 @@ export default function App() {
               href={getWhatsAppUrl(lang)}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1.5 bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-extrabold px-4 py-2.5 rounded-full text-xs uppercase tracking-wider shadow-lg shadow-emerald-500/20 transition-all"
+              className="whitespace-nowrap shrink-0 flex items-center gap-1.5 bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-extrabold px-3.5 py-2.5 rounded-full text-xs uppercase tracking-wider shadow-lg shadow-emerald-500/20 transition-all"
             >
-              <WhatsAppIcon className="w-4 h-4" />
+              <WhatsAppIcon className="w-4 h-4 shrink-0" />
               <span>WhatsApp</span>
             </a>
 
             <a
               href={PHONE_HREF}
-              className="flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-extrabold px-4 py-2.5 rounded-full text-xs uppercase tracking-wider shadow-lg shadow-amber-500/20 transition-all"
+              className="whitespace-nowrap shrink-0 flex items-center gap-1.5 bg-amber-500 hover:bg-amber-400 text-stone-950 font-extrabold px-3.5 py-2.5 rounded-full text-xs tracking-wider shadow-lg shadow-amber-500/20 transition-all"
             >
-              <Phone className="w-4 h-4" />
+              <Phone className="w-4 h-4 shrink-0" />
               <span>{PHONE_DISPLAY}</span>
             </a>
           </div>
@@ -471,7 +471,7 @@ export default function App() {
           </div>
 
           {/* Categories Tabs */}
-          <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-8 no-scrollbar">
+          <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-6 no-scrollbar">
             {t.categories.map((cat) => (
               <button
                 key={cat.id}
@@ -489,6 +489,30 @@ export default function App() {
               </button>
             ))}
           </div>
+
+          {/* Carnes al Gusto Banner (shown on All Dishes and Antojitos) */}
+          {(activeCategory === 'all' || activeCategory === 'antojitos') && t.meatsBanner && (
+            <div className="mb-8 p-4 sm:p-5 rounded-2xl bg-stone-900/85 border border-amber-500/25 space-y-3">
+              <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+                <h3 className="text-sm sm:text-base font-extrabold font-serif text-amber-400">
+                  {t.meatsBanner.title}
+                </h3>
+                <p className="text-xs text-stone-300">
+                  {t.meatsBanner.subtitle}
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {t.meatsBanner.list.map((meat) => (
+                  <span
+                    key={meat}
+                    className="px-2.5 py-1 rounded-lg bg-stone-950/90 border border-stone-800 text-xs font-semibold text-stone-200"
+                  >
+                    {meat}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
 
           {/* Dish Grid */}
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
