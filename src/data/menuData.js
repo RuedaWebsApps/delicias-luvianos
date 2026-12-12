@@ -1,5 +1,13 @@
 export const menuData = {
   es: {
+    nav: {
+      specials: "Especiales del Día",
+      menu: "Menú Digital",
+      kids: "Menú Infantil",
+      hours: "Horarios",
+      printed: "Carta Física",
+      location: "Ubicación"
+    },
     hero: {
       tag: "Tradición y Sabor Auténtico de Tierra Caliente",
       title: "Delicias Luvianos",
@@ -8,8 +16,217 @@ export const menuData = {
       phone: "(512) 835-1894",
       callUs: "Llamar Ahora",
       viewMenu: "Explorar Menú",
+      viewTodaySpecial: "Ver Especial de Hoy",
       seeGallery: "Galería de Platillos",
       musicNotice: "Música ambiental tradicional disponible",
+    },
+    dailySpecials: {
+      heading: "Especiales del Día",
+      subtitle: "Guisos de olla, caldos recién hechos y tradiciones de Guerrero que cambian cada día de la semana.",
+      todayBadge: "Hoy en Cocina",
+      tomorrowBadge: "Especiales de Mañana Martes",
+      mondayNotice: "Los lunes descansamos. Aquí puedes ver lo que cocinamos mañana martes desde las 8:00 AM o explorar toda la semana.",
+      viewFullWeek: "Ver calendario semanal",
+      viewSingleDay: "Ver por día",
+      orderCta: "Apartar o pedir por teléfono",
+      tortillaNote: "Servidos bien calientes con tortillas recién hechas a mano",
+      days: [
+        {
+          dayIndex: 2,
+          shortName: "Mar",
+          name: "Martes",
+          hours: "8:00 AM – 11:30 PM",
+          headline: "Caldo reconfortante y sazón de Tierra Caliente",
+          dishes: [
+            {
+              id: "esp-martes-caldo-pollo",
+              name: "Caldo de Pollo de Rancho",
+              badge: "Especial del Martes",
+              image: "/dishes/caldo de pollo.png",
+              description: "Caldo casero bien calientito con piezas de pollo, elote, calabacitas, ejotes y arroz, acompañado de tortillas hechas a mano.",
+              highlights: ["Recién hecho", "Con verduras frescas", "Tortillas a mano"]
+            },
+            {
+              id: "esp-martes-costillas-ciruelas",
+              name: "Costillas en Salsa Verde con Ciruelas",
+              badge: "Receta de Luvianos",
+              image: "/dishes/Carne de puerco con Ciruelas.png",
+              description: "Joya regional guerrerense: suaves costillas de puerco guisadas en salsa verde de tomatillo con ciruelas criollas del monte, arroz y frijoles.",
+              highlights: ["Sabor de Tierra Caliente", "Arroz y frijoles", "Tortillas a mano"]
+            }
+          ]
+        },
+        {
+          dayIndex: 3,
+          shortName: "Mié",
+          name: "Miércoles",
+          hours: "8:00 AM – 11:30 PM",
+          headline: "Clásicos guerrerenses recién salidos del comal",
+          dishes: [
+            {
+              id: "esp-miercoles-aporreado",
+              name: "Aporreado Estilo Tierra Caliente",
+              badge: "Tradición Guerrerense",
+              image: "/dishes/aporreado.png",
+              description: "Auténtico aporreado de cecina seca deshebrada con huevo, guisado en salsa ranchera tatemada de jitomate y chile, con arroz y frijoles con queso.",
+              highlights: ["Cecina tradicional", "Frijoles con queso", "Tortillas a mano"]
+            },
+            {
+              id: "esp-miercoles-pollo-tomatillo",
+              name: "Pollo en Salsa de Tomatillo",
+              badge: "Especial del Miércoles",
+              image: "/dishes/pollo en salsa tomillo.png",
+              description: "Tiernas piezas de pollo cocinadas a fuego lento en salsa verde asada de tomatillo, acompañadas de arroz mexicano y frijoles refritos.",
+              highlights: ["Salsa verde tatemada", "Arroz y frijoles", "Tortillas a mano"]
+            }
+          ]
+        },
+        {
+          dayIndex: 4,
+          shortName: "Jue",
+          name: "Jueves",
+          hours: "8:00 AM – 11:30 PM",
+          headline: "Tradicional Jueves Pozolero estilo Guerrero",
+          dishes: [
+            {
+              id: "esp-jueves-pozole",
+              name: "Pozole Rojo Tradicional",
+              badge: "Jueves Pozolero",
+              featured: true,
+              image: "/dishes/pozole.png",
+              description: "El ritual de cada jueves: maíz cacahuazintle reventado y carne suave de puerco en caldillo rojo profundo, servido con lechuga, rábanos, cebolla, orégano, limón, tostadas y taquitos dorados.",
+              highlights: ["Guarnición completa", "Con tostadas y taquitos", "Receta guerrerense"]
+            }
+          ]
+        },
+        {
+          dayIndex: 5,
+          shortName: "Vie",
+          name: "Viernes",
+          hours: "7:00 AM – 12:00 AM",
+          headline: "Sazón casero de olla para abrir el fin de semana",
+          dishes: [
+            {
+              id: "esp-viernes-caldo-res",
+              name: "Caldo de Res y Albóndigas",
+              badge: "Especial del Viernes",
+              image: "/dishes/caldo de res con albondigas.png",
+              description: "Sustancioso caldo casero con carne de res y albóndigas sazonadas con yerbabuena, elote dulce, calabacita, zanahoria y repollo.",
+              highlights: ["Res + Albóndigas", "Verduras de temporada", "Tortillas a mano"]
+            },
+            {
+              id: "esp-viernes-verdolagas",
+              name: "Costillas en Salsa con Verdolagas",
+              badge: "Guiso de Campo",
+              image: "/dishes/Costillas de puerco con Verdolagas.png",
+              description: "Costillitas de cerdo suaves bañadas en salsa casera con verdolagas frescas, acompañadas de arroz mexicano y frijoles con queso fresco.",
+              highlights: ["Verdolagas frescas", "Arroz y frijoles", "Tortillas a mano"]
+            }
+          ]
+        },
+        {
+          dayIndex: 6,
+          shortName: "Sáb",
+          name: "Sábado",
+          hours: "7:00 AM – 12:00 AM",
+          headline: "Doble mole artesanal y menudo caliente desde temprano",
+          dishes: [
+            {
+              id: "esp-sabado-mole-rojo",
+              name: "Mole Rojo Artesanal",
+              badge: "Receta de la Casa",
+              image: "/dishes/Mole.png",
+              description: "Nuestro emblemático mole rojo estilo Luvianos de chiles secos y especias tostadas sobre pollo tierno, arroz mexicano y tortillas recién hechas.",
+              highlights: ["Sello de la casa", "Arroz mexicano", "Tortillas a mano"]
+            },
+            {
+              id: "esp-sabado-mole-verde",
+              name: "Mole Verde de Pepita",
+              badge: "Especial Sabatino",
+              image: "/dishes/mole-verde.png",
+              description: "Espeso y aromático mole verde guerrerense preparado con semilla de calabaza, tomatillo y hierbas frescas sobre piezas de pollo con arroz.",
+              highlights: ["Pepita molida", "Receta tradicional", "Tortillas a mano"]
+            },
+            {
+              id: "esp-sabado-menudo",
+              name: "Menudo Rojo Tradicional",
+              badge: "Fin de Semana",
+              image: "/dishes/menudo.png",
+              description: "Menudo rojo bien caliente desde las 7:00 AM en caldillo de chile guajillo, servido con cebolla picada, cilantro, orégano, limón y tortillas a mano.",
+              highlights: ["Desde las 7:00 AM", "Calientito", "Tortillas a mano"]
+            }
+          ]
+        },
+        {
+          dayIndex: 0,
+          shortName: "Dom",
+          name: "Domingo",
+          hours: "6:00 AM – 12:00 AM",
+          headline: "Domingo familiar de Chivo, Quesabirrias y Menudo desde las 6:00 AM",
+          dishes: [
+            {
+              id: "esp-domingo-chivo",
+              name: "Barbacoa de Chivo (Servido y por Libras)",
+              badge: "Rey del Domingo",
+              image: "/dishes/BARBACOA DE CHIVO.png",
+              description: "Jugoso chivo cocinado lentamente con chiles secos y hojas de aguacate. Pídelo en plato servido con consomé caliente o por libras para llevar en familia.",
+              highlights: ["Plato Servido", "Venta por Libras", "Incluye Consomé"]
+            },
+            {
+              id: "esp-domingo-quesabirrias",
+              name: "Quesabirrias de Chivo con Consomé",
+              badge: "Favorito Dominical",
+              image: "/dishes/quesabirrias.png",
+              description: "Tortillas doradas al comal en adobo rojo rellenas de abundante chivo deshebrado y queso Oaxaca fundido, con su vaso de consomé para chopear.",
+              highlights: ["Queso fundido", "Con consomé caliente", "Crujientes al comal"]
+            },
+            {
+              id: "esp-domingo-menudo",
+              name: "Menudo Dominical",
+              badge: "Desde las 6:00 AM",
+              image: "/dishes/menudo.png",
+              description: "El clásico menudo rojo de domingo preparado a fuego lento toda la noche, acompañado de tortillas recién palmeadas, limón, cebolla y orégano.",
+              highlights: ["Abierto 6:00 AM", "Para comer o llevar", "Tortillas a mano"]
+            }
+          ]
+        }
+      ]
+    },
+    kidsMenu: {
+      heading: "Menú Infantil",
+      subtitle: "Porciones pensadas para los más pequeños de la familia, preparadas al momento, 100% sin picante y servidas en nuestra vajilla tradicional.",
+      noSpicePromise: "100% Sin Picante • Salsas siempre por separado",
+      swapNote: "¿Tu peque prefiere arroz en lugar de papas o su Hot Dog simple sin mayonesa? Solo díselo a nuestro equipo al ordenar.",
+      allergenAction: "Consultar guía de alérgenos",
+      items: [
+        {
+          id: "kids-mini-tacos",
+          name: "Mini Tacos con Arroz",
+          subtitle: "Suaves y recién hechos",
+          image: "/dishes/kids-mini-tacos.png",
+          description: "Dos mini taquitos de carne asada finamente picada en tortilla de maíz suave, acompañados de arroz mexicano casero con verduritas.",
+          includes: ["2 Mini Tacos de Carne", "Arroz Mexicano", "Tortilla Suave de Maíz"],
+          dietaryNote: "Tortilla 100% maíz • Sin picante"
+        },
+        {
+          id: "kids-chicken-nuggets",
+          name: "Chicken Nuggets con Papas",
+          subtitle: "Doraditos y crujientes",
+          image: "/dishes/kids-chicken-nuggets.png",
+          description: "Seis nuggets de pollo doraditos al instante, servidos con una porción generosa de papas a la francesa sazonadas y catsup aparte.",
+          includes: ["6 Nuggets de Pollo", "Papas a la Francesa", "Catsup por Separado"],
+          dietaryNote: "Contiene trigo • Sin picante"
+        },
+        {
+          id: "kids-hot-dog",
+          name: "Hot Dog Clásico con Papas",
+          subtitle: "Pan suavecito al comal",
+          image: "/dishes/kids-hot-dog.png",
+          description: "Salchicha clásica en pan suave ligeramente tostado, acompañado de papas a la francesa doraditas y su vasito de catsup aparte.",
+          includes: ["Hot Dog en Pan Suave", "Papas a la Francesa", "Catsup por Separado"],
+          dietaryNote: "Contiene trigo (pídelo con o sin mayonesa)"
+        }
+      ]
     },
     hours: {
       title: "Horario de Atención",
@@ -20,8 +237,8 @@ export const menuData = {
         { day: "Viernes - Sábado", time: "7:00 AM - 12:00 AM", closed: false },
         { day: "Domingo", time: "6:00 AM - 12:00 AM", closed: false },
       ],
-      noticeDeliveryTitle: "Aviso de Entrega a Domicilio",
-      noticeDeliveryText: "Actualmente, el servicio de entrega a través de plataformas como Uber Eats o Postmates podría no estar disponible o estar sujeto a restricciones de la zona. ¡Llámanos directamente para ordenar y recoger caliente!",
+      noticeDeliveryTitle: "Pedidos Directos para Recoger",
+      noticeDeliveryText: "Actualmente, el servicio de entrega a través de plataformas como Uber Eats o Postmates podría no estar disponible en tu zona. Llámanos directo al (512) 835-1894 para preparar tu orden recién hecha.",
       features: [
         "Tortillas 100% hechas a mano",
         "Asientos al aire libre cubiertos",
@@ -35,55 +252,80 @@ export const menuData = {
       { id: "antojitos", name: "Antojitos Mexicanos" },
       { id: "mariscos", name: "Mariscos & Caldos" },
       { id: "sopas", name: "Caldos Tradicionales" },
+      { id: "ninos", name: "Menú Infantil" },
     ],
     items: [
       {
         id: "mole",
-        name: "Pollo en Mole Tradicional",
+        name: "Pollo en Mole Rojo Tradicional",
         category: "especialidades",
         image: "/dishes/Mole.png",
         description: "Nuestra receta estrella artesanal de mole estilo Luvianos con tierna pieza de pollo, arroz mexicano, frijoles y tortillas recién hechas.",
-        tags: ["Especialidad de la Casa", "Popular"]
+        tags: ["Especial Sábado", "Especialidad de la Casa"]
+      },
+      {
+        id: "mole-verde",
+        name: "Pollo en Mole Verde de Pepita",
+        category: "especialidades",
+        image: "/dishes/mole-verde.png",
+        description: "Auténtico mole verde guerrerense espeso de semilla de calabaza, tomatillo y hierbas frescas con piezas de pollo, arroz y tortillas a mano.",
+        tags: ["Especial Sábado", "Tradición"]
       },
       {
         id: "barbacoa-chivo",
-        name: "Barbacoa de Chivo",
+        name: "Barbacoa de Chivo (Servido y por Libras)",
         category: "especialidades",
         image: "/dishes/BARBACOA DE CHIVO.png",
-        description: "Jugosa barbacoa de chivo cocinada lentamente con hierbas de olor y chiles secos, servida con consomé, cebolla, cilantro y salsas.",
-        tags: ["Fin de Semana", "Tradicional"]
+        description: "Jugosa barbacoa de chivo cocinada lentamente con hierbas de olor y chiles secos, servida con consomé o por libras para llevar en domingo.",
+        tags: ["Especial Domingo", "Tradicional"]
+      },
+      {
+        id: "quesabirrias",
+        name: "Quesabirrias de Chivo con Consomé",
+        category: "especialidades",
+        image: "/dishes/quesabirrias.png",
+        description: "Tortillas doradas en adobo al comal rellenas de barbacoa de chivo y queso Oaxaca derretido, servidas con consomé caliente, cebolla y cilantro.",
+        tags: ["Especial Domingo", "Con Consomé"]
+      },
+      {
+        id: "aporreado",
+        name: "Aporreado Estilo Tierra Caliente",
+        category: "especialidades",
+        image: "/dishes/aporreado.png",
+        description: "Clásico de Guerrero con cecina seca deshebrada y huevo guisados en salsa ranchera tatemada, acompañado de arroz y frijoles con queso fresco.",
+        tags: ["Especial Miércoles", "Guerrerense"]
       },
       {
         id: "costillas-verdolagas",
         name: "Costillas de Puerco con Verdolagas",
         category: "especialidades",
         image: "/dishes/Costillas de puerco con Verdolagas.png",
-        description: "Suaves costillitas de cerdo bañadas en salsa verde con verdolagas frescas. El auténtico sabor casero de campo.",
-        tags: ["Casero", "Recomendado"]
+        description: "Suaves costillitas de cerdo bañadas en salsa casera con verdolagas frescas, arroz y frijoles. El auténtico sabor de campo.",
+        tags: ["Especial Viernes", "Casero"]
       },
       {
         id: "carne-ciruelas",
-        name: "Carne de Puerco con Ciruelas",
+        name: "Costillas en Salsa Verde con Ciruelas",
         category: "especialidades",
         image: "/dishes/Carne de puerco con Ciruelas.png",
-        description: "Platillo típico regional con el equilibrio agridulce perfecto de cerdo estofado en salsa especial de ciruelas pasas.",
-        tags: ["Exclusivo Luvianos"]
+        description: "Platillo típico de Tierra Caliente: costillas de puerco en salsa verde tatemada con ciruelas criollas del monte, arroz y frijoles.",
+        tags: ["Especial Martes", "Exclusivo Luvianos"]
       },
       {
         id: "espinazo-puerco",
         name: "Espinazo de Puerco",
         category: "especialidades",
         image: "/dishes/Espinazo de puerco.png",
-        description: "Rico y sustancioso guisado tradicional de espinazo con chile guajillo y especias.",
+        description: "Rico y sustancioso guisado tradicional de espinazo con chile y especias, acompañado de arroz y frijoles.",
         tags: ["Auténtico"]
       },
       {
-        id: "pollo-tomillo",
-        name: "Pollo en Salsa Tomillo",
+        id: "pollo-tomatillo",
+        name: "Pollo en Salsa de Tomatillo",
         category: "especialidades",
         image: "/dishes/pollo en salsa tomillo.png",
-        description: "Pollo sazonado en exquisita salsa de tomate y aromático tomillo fresco de monte.",
-        tags: ["Aromático"]
+        description: "Piezas de pollo sazonadas a fuego lento en exquisita salsa verde asada de tomatillo, acompañadas de arroz y frijoles con queso.",
+        tags: ["Especial Miércoles", "Casero"]
       },
       {
         id: "milanesa-pollo",
@@ -92,6 +334,46 @@ export const menuData = {
         image: "/dishes/milanesa de pollo.png",
         description: "Pechuga de pollo empanizada dorada y crujiente, servida con arroz, frijoles, ensalada fresca y tortillas a mano.",
         tags: ["Favorito"]
+      },
+      {
+        id: "pozole",
+        name: "Pozole Rojo Estilo Guerrero",
+        category: "sopas",
+        image: "/dishes/pozole.png",
+        description: "Tradicional pozole rojo de los jueves con maíz cacahuazintle y carne de puerco, servido con lechuga, rábanos, cebolla, limón, tostadas y taquitos.",
+        tags: ["Especial Jueves", "Jueves Pozolero"]
+      },
+      {
+        id: "menudo",
+        name: "Menudo Rojo Tradicional",
+        category: "sopas",
+        image: "/dishes/menudo.png",
+        description: "Reconfortante menudo rojo de sábado y domingo en caldillo de guajillo con maíz, cebolla, cilantro, orégano, limón y tortillas a mano.",
+        tags: ["Sábado y Domingo", "Fin de Semana"]
+      },
+      {
+        id: "caldo-res-albondigas",
+        name: "Caldo de Res con Albóndigas",
+        category: "sopas",
+        image: "/dishes/caldo de res con albondigas.png",
+        description: "Suculento caldo con verduras frescas de temporada, carne de res y sabrosas albóndigas caseras sazonadas con yerbabuena.",
+        tags: ["Especial Viernes", "Casero"]
+      },
+      {
+        id: "caldo-pollo",
+        name: "Caldo de Pollo de Rancho",
+        category: "sopas",
+        image: "/dishes/caldo de pollo.png",
+        description: "Caldo nutritivo y calientito con verduras frescas, arroz y piezas de pollo sazonadas al estilo tradicional.",
+        tags: ["Especial Martes", "Nutritivo"]
+      },
+      {
+        id: "albondigas",
+        name: "Albóndigas en Caldillo",
+        category: "sopas",
+        image: "/dishes/ALBONDIGA.png",
+        description: "Esferas de carne molida sazonada con yerbabuena en un caldillo suave de jitomate con verduras.",
+        tags: ["Tradición"]
       },
       {
         id: "tacos",
@@ -170,7 +452,7 @@ export const menuData = {
         name: "Enchiladas Verdes",
         category: "antojitos",
         image: "/dishes/enchiladas verdes.png",
-        description: "Rellenas de pollo y bañadas en salsa verde tomatillo tatemada, gratinadas con queso y crema fresca.",
+        description: "Rellenas de pollo y bañadas en salsa verde de tomatillo tatemada, gratinadas con queso y crema fresca.",
         tags: ["Recomendado"]
       },
       {
@@ -178,7 +460,7 @@ export const menuData = {
         name: "Enchiladas Rojas",
         category: "antojitos",
         image: "/dishes/enchiladas-rojas.png",
-        description: "Tradicionales enchiladas bañadas en suave adobo rojo de chiles secos, servidas con lechuga, cebolla morada y queso.",
+        description: "Tradicionales enchiladas bañadas en suave adobo rojo de chiles secos, servidas con lechuga, cebolla y queso.",
         tags: ["Sabor de Casa"]
       },
       {
@@ -238,28 +520,28 @@ export const menuData = {
         tags: ["Completo"]
       },
       {
-        id: "caldo-res-albondigas",
-        name: "Caldo de Res con Albóndigas",
-        category: "sopas",
-        image: "/dishes/caldo de res con albondigas.png",
-        description: "Suculento caldo con verduras frescas de temporada y sabrosas albóndigas caseras de res.",
-        tags: ["Casero"]
+        id: "cat-kids-mini-tacos",
+        name: "Mini Tacos con Arroz (Infantil)",
+        category: "ninos",
+        image: "/dishes/kids-mini-tacos.png",
+        description: "Dos mini tacos de carne asada en tortilla de maíz suave servidos con arroz mexicano casero. 100% sin picante.",
+        tags: ["Menú Infantil", "Sin Picante"]
       },
       {
-        id: "caldo-pollo",
-        name: "Caldo de Pollo de Rancho",
-        category: "sopas",
-        image: "/dishes/caldo de pollo.png",
-        description: "Caldo nutritivo y calientito con verduras, arroz y piezas de pollo sazonadas al estilo de mamá.",
-        tags: ["Nutritivo"]
+        id: "cat-kids-nuggets",
+        name: "Chicken Nuggets con Papas (Infantil)",
+        category: "ninos",
+        image: "/dishes/kids-chicken-nuggets.png",
+        description: "Seis nuggets de pollo doraditos servidos con papas a la francesa sazonadas y vasito de catsup aparte.",
+        tags: ["Menú Infantil", "Favorito"]
       },
       {
-        id: "albondigas",
-        name: "Albóndigas en Caldillo",
-        category: "sopas",
-        image: "/dishes/ALBONDIGA.png",
-        description: "Esferas de carne molida sazonada con yerbabuena en un caldillo suave de jitomate con verduras.",
-        tags: ["Tradición"]
+        id: "cat-kids-hotdog",
+        name: "Hot Dog con Papas (Infantil)",
+        category: "ninos",
+        image: "/dishes/kids-hot-dog.png",
+        description: "Salchicha clásica en pan suave ligeramente tostado, acompañado de papas a la francesa y catsup aparte.",
+        tags: ["Menú Infantil", "Sin Picante"]
       }
     ],
     physicalMenu: {
@@ -280,16 +562,233 @@ export const menuData = {
     }
   },
   en: {
+    nav: {
+      specials: "Daily Specials",
+      menu: "Digital Menu",
+      kids: "Kids Menu",
+      hours: "Hours",
+      printed: "Printed Menu",
+      location: "Location"
+    },
     hero: {
-      tag: "Authentic Mexican Heritage & Flavors",
+      tag: "Authentic Guerrero & Tierra Caliente Heritage",
       title: "Delicias Luvianos",
       subtitle: "Authentic traditional Mexican cuisine in Austin, Texas. Renowned for our fresh handmade corn tortillas, generous portions, and signature homemade mole.",
       address: "601 E Rundberg Ln, Austin, TX 78753",
       phone: "(512) 835-1894",
       callUs: "Call to Order",
       viewMenu: "Explore Menu",
+      viewTodaySpecial: "See Today's Special",
       seeGallery: "Dish Gallery",
       musicNotice: "Traditional background music available",
+    },
+    dailySpecials: {
+      heading: "Daily Specials",
+      subtitle: "Slow-simmered regional Guerrero stews and traditional broths freshly prepared for each day of the week.",
+      todayBadge: "Cooking Today",
+      tomorrowBadge: "Tomorrow's Tuesday Specials",
+      mondayNotice: "We rest on Mondays. Here is what will be simmering fresh tomorrow Tuesday starting at 8:00 AM, or browse the full week.",
+      viewFullWeek: "View weekly calendar",
+      viewSingleDay: "View by day",
+      orderCta: "Call to order or reserve",
+      tortillaNote: "Served piping hot with fresh handmade corn tortillas",
+      days: [
+        {
+          dayIndex: 2,
+          shortName: "Tue",
+          name: "Tuesday",
+          hours: "8:00 AM – 11:30 PM",
+          headline: "Comforting ranch broth & Tierra Caliente pork ribs",
+          dishes: [
+            {
+              id: "esp-martes-caldo-pollo",
+              name: "Ranch-Style Chicken Broth (Caldo de Pollo)",
+              badge: "Tuesday Special",
+              image: "/dishes/caldo de pollo.png",
+              description: "Piping-hot homestyle chicken broth simmered with tender chicken pieces, sweet corn, squash, green beans, rice, and warm handmade tortillas.",
+              highlights: ["Simmered fresh", "Garden vegetables", "Handmade tortillas"]
+            },
+            {
+              id: "esp-martes-costillas-ciruelas",
+              name: "Pork Ribs in Green Salsa with Wild Plums",
+              badge: "Luvianos Heritage",
+              image: "/dishes/Carne de puerco con Ciruelas.png",
+              description: "A treasured Tierra Caliente regional dish: tender pork ribs braised in roasted green tomatillo salsa with native Mexican hog plums (ciruelas), rice, and beans.",
+              highlights: ["Regional specialty", "Rice & beans included", "Handmade tortillas"]
+            }
+          ]
+        },
+        {
+          dayIndex: 3,
+          shortName: "Wed",
+          name: "Wednesday",
+          hours: "8:00 AM – 11:30 PM",
+          headline: "Guerrero country classics straight from the comal",
+          dishes: [
+            {
+              id: "esp-miercoles-aporreado",
+              name: "Guerrero-Style Aporreado",
+              badge: "Tierra Caliente Classic",
+              image: "/dishes/aporreado.png",
+              description: "Shredded cured beef cecina scrambled with golden eggs and simmered in a fire-roasted tomato and chile ranchero sauce, served with rice and queso-topped beans.",
+              highlights: ["Traditional cecina", "Beans with queso fresco", "Handmade tortillas"]
+            },
+            {
+              id: "esp-miercoles-pollo-tomatillo",
+              name: "Chicken in Roasted Tomatillo Salsa",
+              badge: "Wednesday Special",
+              image: "/dishes/pollo en salsa tomillo.png",
+              description: "Tender chicken pieces slow-simmered in a tangy roasted green tomatillo sauce, accompanied by Mexican rice and refried pinto beans.",
+              highlights: ["Fire-roasted tomatillo", "Rice & beans", "Handmade tortillas"]
+            }
+          ]
+        },
+        {
+          dayIndex: 4,
+          shortName: "Thu",
+          name: "Thursday",
+          hours: "8:00 AM – 11:30 PM",
+          headline: "Traditional Guerrero-Style Pozole Thursday",
+          dishes: [
+            {
+              id: "esp-jueves-pozole",
+              name: "Traditional Red Pozole (Pozole Rojo)",
+              badge: "Pozole Thursday",
+              featured: true,
+              image: "/dishes/pozole.png",
+              description: "A true Guerrero Thursday tradition: tender pork and plump hominy simmered in deep red guajillo broth, served with crisp lettuce, radishes, onion, oregano, lime, tostadas, and crispy rolled taquitos.",
+              highlights: ["Full garnish platter", "Tostadas & crispy taquitos", "Thursday exclusive"]
+            }
+          ]
+        },
+        {
+          dayIndex: 5,
+          shortName: "Fri",
+          name: "Friday",
+          hours: "7:00 AM – 12:00 AM",
+          headline: "Hearty homestyle stews to welcome the weekend",
+          dishes: [
+            {
+              id: "esp-viernes-caldo-res",
+              name: "Beef & Mint-Meatball Broth (Caldo de Res y Albóndigas)",
+              badge: "Friday Special",
+              image: "/dishes/caldo de res con albondigas.png",
+              description: "Rich slow-cooked beef soup featuring tender beef cuts, homemade mint-seasoned meatballs, sweet corn, squash, carrots, and cabbage.",
+              highlights: ["Beef & meatballs", "Fresh vegetables", "Handmade tortillas"]
+            },
+            {
+              id: "esp-viernes-verdolagas",
+              name: "Pork Ribs with Verdolagas (Purslane)",
+              badge: "Country Stew",
+              image: "/dishes/Costillas de puerco con Verdolagas.png",
+              description: "Succulent pork ribs simmered in savory salsa with fresh purslane greens (verdolagas), served alongside Mexican rice and beans with queso fresco.",
+              highlights: ["Fresh purslane greens", "Rice & beans", "Handmade tortillas"]
+            }
+          ]
+        },
+        {
+          dayIndex: 6,
+          shortName: "Sat",
+          name: "Saturday",
+          hours: "7:00 AM – 12:00 AM",
+          headline: "Dual handcrafted Red & Green Moles plus morning Menudo",
+          dishes: [
+            {
+              id: "esp-sabado-mole-rojo",
+              name: "Handcrafted Red Mole (Mole Rojo)",
+              badge: "House Signature",
+              image: "/dishes/Mole.png",
+              description: "Our renowned Luvianos-style red mole crafted from toasted dried chilies and spices over tender chicken, served with Mexican rice and handmade tortillas.",
+              highlights: ["House signature", "Mexican rice", "Handmade tortillas"]
+            },
+            {
+              id: "esp-sabado-mole-verde",
+              name: "Pumpkin-Seed Green Mole (Mole Verde)",
+              badge: "Saturday Special",
+              image: "/dishes/mole-verde.png",
+              description: "Velvety Guerrero green mole ground from toasted pumpkin seeds (pepita), tomatillos, and fresh herbs over tender chicken pieces with rice.",
+              highlights: ["Ground pepita sauce", "Guerrero recipe", "Handmade tortillas"]
+            },
+            {
+              id: "esp-sabado-menudo",
+              name: "Traditional Red Menudo",
+              badge: "Weekend Classic",
+              image: "/dishes/menudo.png",
+              description: "Steaming red guajillo honeycomb tripe and hominy soup ready from 7:00 AM, served with diced onion, cilantro, oregano, lime, and handmade tortillas.",
+              highlights: ["Ready at 7:00 AM", "Piping hot", "Handmade tortillas"]
+            }
+          ]
+        },
+        {
+          dayIndex: 0,
+          shortName: "Sun",
+          name: "Sunday",
+          hours: "6:00 AM – 12:00 AM",
+          headline: "Sunday Goat Barbacoa, Quesabirrias & 6:00 AM Menudo",
+          dishes: [
+            {
+              id: "esp-domingo-chivo",
+              name: "Goat Barbacoa (Plated or By the Pound)",
+              badge: "Sunday Crown Jewel",
+              image: "/dishes/BARBACOA DE CHIVO.png",
+              description: "Slow-braised goat meat infused with dried chilies and aromatic herbs. Order it plated with hot consomé and tortillas, or by the pound for the whole family.",
+              highlights: ["Plated Dinner", "Sold By the Pound", "Includes Consomé"]
+            },
+            {
+              id: "esp-domingo-quesabirrias",
+              name: "Goat Quesabirrias with Consomé",
+              badge: "Sunday Favorite",
+              image: "/dishes/quesabirrias.png",
+              description: "Adobo-dipped corn tortillas crisped on the griddle with juicy shredded goat barbacoa and melted Oaxaca cheese, served with rich dipping consomé.",
+              highlights: ["Melted Oaxaca cheese", "Hot dipping consomé", "Crisped on the comal"]
+            },
+            {
+              id: "esp-domingo-menudo",
+              name: "Sunday Morning Menudo",
+              badge: "From 6:00 AM",
+              image: "/dishes/menudo.png",
+              description: "Classic overnight-simmered red Menudo ready at 6:00 AM sharp, served with freshly pressed corn tortillas, lime, diced onion, and oregano.",
+              highlights: ["Open 6:00 AM", "Dine-in or Takeout", "Handmade tortillas"]
+            }
+          ]
+        }
+      ]
+    },
+    kidsMenu: {
+      heading: "Kids Menu",
+      subtitle: "Kid-approved portions cooked fresh to order, 100% mild with zero spice, and served on our traditional handcrafted pottery.",
+      noSpicePromise: "100% Mild & Spice-Free • Salsas always on the side",
+      swapNote: "Prefer Mexican rice instead of fries, or a plain Hot Dog bun with no mayo? Just let us know when ordering.",
+      allergenAction: "View allergen guide",
+      items: [
+        {
+          id: "kids-mini-tacos",
+          name: "Mini Tacos & Rice",
+          subtitle: "Soft, warm & mild",
+          image: "/dishes/kids-mini-tacos.png",
+          description: "Two soft mini corn tacos topped with finely diced grilled steak, served alongside fluffy homemade Mexican rice with veggies.",
+          includes: ["2 Mini Steak Tacos", "Mexican Rice", "Soft Corn Tortillas"],
+          dietaryNote: "100% corn tortilla • Zero spice"
+        },
+        {
+          id: "kids-chicken-nuggets",
+          name: "Chicken Nuggets & Fries",
+          subtitle: "Golden & crispy",
+          image: "/dishes/kids-chicken-nuggets.png",
+          description: "Six golden-crisp chicken nuggets cooked fresh to order with a generous side of seasoned french fries and ketchup on the side.",
+          includes: ["6 Crispy Nuggets", "Seasoned Fries", "Ketchup Cup on Side"],
+          dietaryNote: "Contains wheat • Zero spice"
+        },
+        {
+          id: "kids-hot-dog",
+          name: "Classic Hot Dog & Fries",
+          subtitle: "Toasted soft bun",
+          image: "/dishes/kids-hot-dog.png",
+          description: "Classic all-beef style frank in a lightly toasted soft bun, served with golden seasoned french fries and a side cup of ketchup.",
+          includes: ["Soft-Bun Hot Dog", "Seasoned Fries", "Ketchup Cup on Side"],
+          dietaryNote: "Contains wheat (with or without mayo)"
+        }
+      ]
     },
     hours: {
       title: "Business Hours",
@@ -300,8 +799,8 @@ export const menuData = {
         { day: "Friday - Saturday", time: "7:00 AM - 12:00 AM", closed: false },
         { day: "Sunday", time: "6:00 AM - 12:00 AM", closed: false },
       ],
-      noticeDeliveryTitle: "Delivery Service Notice",
-      noticeDeliveryText: "Currently, delivery service through third-party platforms such as Uber Eats or Postmates might be unavailable or restricted by area. Please call us directly for fast pick-up!",
+      noticeDeliveryTitle: "Direct Phone Takeout Notice",
+      noticeDeliveryText: "Delivery through third-party platforms like Uber Eats or Postmates may be unavailable in your area. Call us directly at (512) 835-1894 for fast, piping-hot pick-up.",
       features: [
         "100% Handcrafted Tortillas",
         "Covered Outdoor Patio Seating",
@@ -315,55 +814,80 @@ export const menuData = {
       { id: "antojitos", name: "Mexican Street Food" },
       { id: "mariscos", name: "Seafood" },
       { id: "sopas", name: "Soups & Broths" },
+      { id: "ninos", name: "Kids Menu" },
     ],
     items: [
       {
         id: "mole",
-        name: "Chicken in Traditional Mole",
+        name: "Chicken in Traditional Red Mole",
         category: "especialidades",
         image: "/dishes/Mole.png",
-        description: "Our signature handcrafted Luvianos-style mole sauce served over tender chicken, with Mexican rice, beans, and warm handmade tortillas.",
-        tags: ["House Specialty", "Popular"]
+        description: "Our signature handcrafted Luvianos-style red mole sauce served over tender chicken, with Mexican rice, beans, and warm handmade tortillas.",
+        tags: ["Saturday Special", "House Specialty"]
+      },
+      {
+        id: "mole-verde",
+        name: "Chicken in Pumpkin-Seed Green Mole",
+        category: "especialidades",
+        image: "/dishes/mole-verde.png",
+        description: "Rich Guerrero-style green mole crafted from ground pumpkin seeds, tomatillos, and fresh herbs over tender chicken with Mexican rice.",
+        tags: ["Saturday Special", "Traditional"]
       },
       {
         id: "barbacoa-chivo",
-        name: "Slow-Braised Goat Barbacoa",
+        name: "Goat Barbacoa (Plated or By the Pound)",
         category: "especialidades",
         image: "/dishes/BARBACOA DE CHIVO.png",
-        description: "Juicy slow-cooked goat meat infused with dried peppers and aromatic herbs, served with rich broth, diced onions, cilantro, and limes.",
-        tags: ["Weekend Special", "Traditional"]
+        description: "Juicy slow-cooked goat meat infused with dried peppers and herbs, served plated with consomé or sold by the pound on Sundays.",
+        tags: ["Sunday Special", "Traditional"]
+      },
+      {
+        id: "quesabirrias",
+        name: "Goat Quesabirrias with Consomé",
+        category: "especialidades",
+        image: "/dishes/quesabirrias.png",
+        description: "Crispy adobo-dipped corn tortillas folded with slow-braised goat barbacoa and melted Oaxaca cheese, served with hot consomé for dipping.",
+        tags: ["Sunday Special", "With Consomé"]
+      },
+      {
+        id: "aporreado",
+        name: "Guerrero-Style Aporreado",
+        category: "especialidades",
+        image: "/dishes/aporreado.png",
+        description: "Tierra Caliente specialty of shredded cured beef cecina scrambled with egg in fire-roasted ranchero salsa, with rice and queso-topped beans.",
+        tags: ["Wednesday Special", "Regional"]
       },
       {
         id: "costillas-verdolagas",
         name: "Pork Ribs with Verdolagas (Purslane)",
         category: "especialidades",
         image: "/dishes/Costillas de puerco con Verdolagas.png",
-        description: "Tender pork ribs simmered in a tangy green tomatillo sauce with fresh purslane greens. Pure country-style Mexican home cooking.",
-        tags: ["Homestyle", "Recommended"]
+        description: "Tender pork ribs simmered in savory salsa with fresh purslane greens, rice, and beans. Pure country-style Mexican home cooking.",
+        tags: ["Friday Special", "Homestyle"]
       },
       {
         id: "carne-ciruelas",
-        name: "Pork with Prunes Sauce",
+        name: "Pork Ribs in Green Salsa with Wild Plums",
         category: "especialidades",
         image: "/dishes/Carne de puerco con Ciruelas.png",
-        description: "A cherished regional specialty featuring a harmonious sweet-savory braised pork stewed in special dried plum sauce.",
-        tags: ["Luvianos Exclusive"]
+        description: "A cherished Tierra Caliente specialty featuring tender pork ribs braised in roasted green tomatillo salsa with Mexican wild plums, rice, and beans.",
+        tags: ["Tuesday Special", "Luvianos Exclusive"]
       },
       {
         id: "espinazo-puerco",
         name: "Pork Backbone Stew (Espinazo)",
         category: "especialidades",
         image: "/dishes/Espinazo de puerco.png",
-        description: "Hearty and deeply flavorful stew cooked with guajillo chilies and authentic Mexican spices.",
+        description: "Hearty and deeply flavorful pork stew cooked with traditional chilies and spices, served with rice and beans.",
         tags: ["Authentic"]
       },
       {
-        id: "pollo-tomillo",
-        name: "Chicken in Thyme Sauce",
+        id: "pollo-tomatillo",
+        name: "Chicken in Roasted Tomatillo Salsa",
         category: "especialidades",
         image: "/dishes/pollo en salsa tomillo.png",
-        description: "Chicken simmered in an aromatic stew of crushed tomatoes and wild mountain thyme.",
-        tags: ["Aromatic"]
+        description: "Chicken pieces slow-simmered in a tangy fire-roasted green tomatillo sauce, served with Mexican rice and refried beans.",
+        tags: ["Wednesday Special", "Homestyle"]
       },
       {
         id: "milanesa-pollo",
@@ -372,6 +896,46 @@ export const menuData = {
         image: "/dishes/milanesa de pollo.png",
         description: "Golden-crisp breaded chicken breast served with traditional rice, refried beans, fresh garden salad, and handmade tortillas.",
         tags: ["Guest Favorite"]
+      },
+      {
+        id: "pozole",
+        name: "Guerrero-Style Red Pozole",
+        category: "sopas",
+        image: "/dishes/pozole.png",
+        description: "Our Thursday Pozole tradition: tender pork and hominy in deep red guajillo broth with lettuce, radishes, onion, lime, tostadas, and crispy taquitos.",
+        tags: ["Thursday Special", "Pozole Thursday"]
+      },
+      {
+        id: "menudo",
+        name: "Traditional Red Menudo",
+        category: "sopas",
+        image: "/dishes/menudo.png",
+        description: "Weekend red guajillo honeycomb tripe and hominy soup served Saturday and Sunday mornings with onion, cilantro, oregano, lime, and handmade tortillas.",
+        tags: ["Sat & Sun Special", "Weekend"]
+      },
+      {
+        id: "caldo-res-albondigas",
+        name: "Beef & Meatball Garden Stew",
+        category: "sopas",
+        image: "/dishes/caldo de res con albondigas.png",
+        description: "Simmered beef broth laden with sweet corn, carrots, squash, cabbage, beef cuts, and tender mint-infused meatballs.",
+        tags: ["Friday Special", "Homestyle"]
+      },
+      {
+        id: "caldo-pollo",
+        name: "Ranch-Style Chicken Broth",
+        category: "sopas",
+        image: "/dishes/caldo de pollo.png",
+        description: "Soothing chicken soup with seasonal vegetables, rice, and tender chicken pieces served with handmade tortillas.",
+        tags: ["Tuesday Special", "Nutritious"]
+      },
+      {
+        id: "albondigas",
+        name: "Mexican Meatball Soup",
+        category: "sopas",
+        image: "/dishes/ALBONDIGA.png",
+        description: "Seasoned mint-infused beef meatballs swimming in a savory light roasted tomato and vegetable broth.",
+        tags: ["Traditional"]
       },
       {
         id: "tacos",
@@ -458,7 +1022,7 @@ export const menuData = {
         name: "Red Chile Enchiladas",
         category: "antojitos",
         image: "/dishes/enchiladas-rojas.png",
-        description: "Tortillas dipped in gentle dried red chile sauce, filled with chicken or queso fresco, served with diced red onions and sour cream.",
+        description: "Tortillas dipped in gentle dried red chile sauce, filled with chicken or queso fresco, served with diced onions and sour cream.",
         tags: ["Comfort Food"]
       },
       {
@@ -518,28 +1082,28 @@ export const menuData = {
         tags: ["House Favorite"]
       },
       {
-        id: "caldo-res-albondigas",
-        name: "Beef & Meatball Garden Stew",
-        category: "sopas",
-        image: "/dishes/caldo de res con albondigas.png",
-        description: "Simmered beef broth laden with sweet corn, carrots, squash, cabbage, and tender beef meatballs.",
-        tags: ["Homestyle"]
+        id: "cat-kids-mini-tacos",
+        name: "Mini Tacos & Rice (Kids)",
+        category: "ninos",
+        image: "/dishes/kids-mini-tacos.png",
+        description: "Two soft mini steak corn tacos served with fluffy homemade Mexican rice. 100% mild with zero spice.",
+        tags: ["Kids Menu", "Mild"]
       },
       {
-        id: "caldo-pollo",
-        name: "Homestyle Chicken Broth",
-        category: "sopas",
-        image: "/dishes/caldo de pollo.png",
-        description: "Soothing golden chicken soup with seasonal vegetables, rice, cilantro, and fresh lime on the side.",
-        tags: ["Nutritious"]
+        id: "cat-kids-nuggets",
+        name: "Chicken Nuggets & Fries (Kids)",
+        category: "ninos",
+        image: "/dishes/kids-chicken-nuggets.png",
+        description: "Six golden-crisp chicken nuggets served with seasoned french fries and ketchup cup on the side.",
+        tags: ["Kids Menu", "Favorite"]
       },
       {
-        id: "albondigas",
-        name: "Mexican Meatball Soup",
-        category: "sopas",
-        image: "/dishes/ALBONDIGA.png",
-        description: "Seasoned mint-infused beef meatballs swimming in a savory light roasted tomato and vegetable broth.",
-        tags: ["Traditional"]
+        id: "cat-kids-hotdog",
+        name: "Classic Hot Dog & Fries (Kids)",
+        category: "ninos",
+        image: "/dishes/kids-hot-dog.png",
+        description: "Classic frank in a lightly toasted soft bun, served with seasoned french fries and ketchup on the side.",
+        tags: ["Kids Menu", "Mild"]
       }
     ],
     physicalMenu: {
